@@ -1,0 +1,6 @@
+CardShift-CN
+Copyright 2026 CardShift-CN contributors
+
+Apache License 2.0 covers the original code, evaluation materials and released benchmark data to the extent of the contributors' rights. Third-party trademarks, names, publicity and privacy rights remain with their respective holders. No endorsement by any merchant, model developer or brand is implied.
+
+This export replaces identifiers, removes embedded image metadata and omits records that did not pass release screening. Upstream model weights and software are not bundled. Use their respective terms. See DATA.md for the release scope and attribution procedure.

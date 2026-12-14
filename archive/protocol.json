@@ -1,0 +1,213 @@
+{
+  "engine": {
+    "name": "vllm",
+    "dtype": "bfloat16",
+    "max_model_len": 8192,
+    "concurrency": 16,
+    "max_num_batched_tokens": 8192,
+    "gpu_memory_utilization": 0.45,
+    "limit_mm_per_prompt": {
+      "image": 1,
+      "video": 0
+    },
+    "generation_config": "vllm",
+    "chat_template_content_format": "openai",
+    "enforce_eager": true
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "max_tokens": 1024,
+    "seed": 20261212,
+    "n": 1,
+    "stream": false,
+    "return_token_ids": true
+  },
+  "qwen_template_kwargs": {
+    "enable_thinking": false
+  },
+  "prompt": "\n\n# 用户意图：\n{query}\n\n# 商品信息：\n{product_text}",
+  "image_order": "historical scoring.py ordering: native text first, image second in the same user turn; no image item in txt",
+  "price_rule": "Use the canonical rubric verbatim, including its instruction to exclude price and budget from scoring. Retain supplied product text fields unchanged.",
+  "score_parser": "Require a complete JSON object with exactly reason (nonempty string) and score (integer 0..4), no Markdown or trailing text, no duplicate fields. Mark other responses invalid.",
+  "attempts_per_request": 3,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261212,
+    "ci": [
+      0.025,
+      0.975
+    ],
+    "single_and_pairs": "goods_id",
+    "recall_and_ranking": "exact query cluster",
+    "cohort": "paired common valid",
+    "resampling": "sample clusters uniformly with replacement, weight each selected member equally"
+  },
+  "rubric_original_sha256": "5efc5be4e91cf32a7dcd5ab8e5d5c61dd1b6d7e92a29b9b6e34ca7602435f97f",
+  "provider_name_redacted": true,
+  "models": {
+    "qwen-base": {
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "model_file_sha256": {
+        "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+        "config.json": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4",
+        "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+        "model.safetensors-00001-of-00001.safetensors": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1",
+        "model.safetensors.index.json": "aca8afed9da75b0f050b408d270766fd77627f1af401e240f61c3b47d0db02f9",
+        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "tokenizer_config.json": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+        "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+        "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+      },
+      "profile": {
+        "run_variant": "qwen-historical-pixels-v2",
+        "mm_processor_kwargs": {
+          "size": {
+            "shortest_edge": 65536,
+            "longest_edge": 262144
+          }
+        },
+        "basis": "Historical H800 evaluator image pixel settings supplied by the coordinator. Original v1 pilot retained separately after two image contexts exceeded the model limit."
+      },
+      "first_valid_attempt": {
+        "1": 6717,
+        "2": 13,
+        "3": 4
+      },
+      "failed_after_retries": {
+        "invalid_scoring_json": 32
+      },
+      "image_token_range": [
+        234,
+        256
+      ]
+    },
+    "checkpoint-247": {
+      "model": "checkpoint-247",
+      "revision": null,
+      "model_file_sha256": {
+        "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+        "config.json": "531b2356f75f227ca353c24b979605b64a9f2e914301ccc266c81b0534bc409f",
+        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "processor_config.json": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+        "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "tokenizer_config.json": "792fa3f0cb88b111e54ef3134c873531008c4df471d108da17903426e308aa7b",
+        "model.safetensors": "ba70c8c374e1e6cc3780dc8968bbb6a63b3fa9c62333f1cd75e35b3313ec1942"
+      },
+      "profile": {
+        "run_variant": "qwen-historical-pixels-v2",
+        "mm_processor_kwargs": {
+          "size": {
+            "shortest_edge": 65536,
+            "longest_edge": 262144
+          }
+        },
+        "basis": "Same historical Qwen processor settings as qwen-base."
+      },
+      "first_valid_attempt": {
+        "1": 6766
+      },
+      "failed_after_retries": {},
+      "image_token_range": [
+        234,
+        256
+      ]
+    },
+    "internvl": {
+      "model": "OpenGVLab/InternVL3_5-8B",
+      "revision": "9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79",
+      "model_file_sha256": {
+        "added_tokens.json": "e5c2531bd62d25dd2a7401203a20f7ffb0976a026299cb4d6ff2d559d7ac3e28",
+        "chat_template.jinja": "cabb34545cf3d04f4d256439f6b8e9f6fcf61edaaee3b8cb5c0937a7ea6206d7",
+        "config.json": "e849152d81a9eb158475d493d6c5ba1fc935d35ed01429bbd0182582416bb963",
+        "generation_config.json": "d599f7f3bee654c13b4b53652d239efb4bf80fbf4b4e46f57318f41b981bae9a",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model-00001-of-00004.safetensors": "8948bf3bae28444c3a5f9120429acff1121ff3716b5f5e4a5041d511cab0bd12",
+        "model-00002-of-00004.safetensors": "0646e5f2b3a811150998a7cb47bbbd38d5e812b2f2be365a2f6fe52c5c789c13",
+        "model-00003-of-00004.safetensors": "e834ec95e94830b3da4a23df06abc296ba48756589eec359bdbfcc541358721a",
+        "model-00004-of-00004.safetensors": "8c33a67f6ea2cc5c35fd631a763d70b52e4b132e12ca331c1767c0a95326840e",
+        "model.safetensors.index.json": "96c2010f8ba2a6b1687753a52fe797667ab8a8de958104e409e7e65439074af5",
+        "preprocessor_config.json": "af09ffbe57900d5ae07f93f4c20693559a272e32fa6c5f816132cb71985aac98",
+        "processor_config.json": "3511f4ae65c2fa5c1ab6a0fb2bb2fe767d6f0ee53ba412953b33acc892327c2a",
+        "special_tokens_map.json": "13a6dea522a937ef05172912c66214162c75165e723a3d6cf4ae2d09752013bf",
+        "tokenizer.json": "6581c44164d273d4222df982905a7e0450dcf3a4a7ebe98f9ec53e4de05beffe",
+        "tokenizer_config.json": "01fa09d7bd718d09a7d795aec4fb310f2be928b5273fd16faf64037f0e3993d5",
+        "video_preprocessor_config.json": "b7f9c784a27f30ddb3fc78fca353ab6ce982c2a263b702e2547302e8c1e0087a",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "profile": {
+        "run_variant": "internvl-official-processor-v1",
+        "mm_processor_kwargs": {},
+        "basis": "Pinned official InternVL dynamic image size and tiling defaults from its checkpoint."
+      },
+      "first_valid_attempt": {
+        "1": 6766
+      },
+      "failed_after_retries": {},
+      "image_token_range": [
+        1280,
+        3328
+      ]
+    }
+  },
+  "training_recipe": {
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.95,
+    "adam_eps": 1e-08,
+    "add_non_thinking_prefix": true,
+    "bf16": true,
+    "clip_grad": 1.0,
+    "context_parallel_size": 1,
+    "data_seed": 42,
+    "dataset_shuffle": true,
+    "eval_iters": 0,
+    "finetune": true,
+    "freeze_aligner": true,
+    "freeze_llm": false,
+    "freeze_vit": true,
+    "global_batch_size": 32,
+    "gpu": "NVIDIA H800",
+    "gpu_count": 4,
+    "gradient_accumulation_steps": 8,
+    "initialization_name": "Qwen3.5-2B",
+    "launcher_environment": {
+      "IMAGE_MAX_TOKEN_NUM": 256,
+      "MAX_PIXELS": 262144
+    },
+    "loss_scale": "default+ignore_empty_think",
+    "lr": 1e-05,
+    "lr_decay_style": "cosine",
+    "lr_warmup_fraction": 0.05,
+    "lr_warmup_init": 0.0,
+    "max_length": 8192,
+    "micro_batch_size": 1,
+    "min_lr": 1e-06,
+    "model_revision": null,
+    "model_type": "qwen3_5",
+    "module_counts": "MultimodalGPTModel: 2213.2417M Params (1881.8251M Trainable [85.0257%]), 0.0000M Buffers.",
+    "ms_swift": "4.5.0.dev0",
+    "mtp_num_layers": 0,
+    "num_train_epochs": 1,
+    "optimizer": "adam",
+    "optimizer_cpu_offload": true,
+    "optimizer_offload_fraction": 1.0,
+    "packing": false,
+    "padding_free": true,
+    "pipeline_model_parallel_size": 1,
+    "pytorch": "2.8.0+cu129",
+    "seed": 42,
+    "split_dataset_ratio": 0.0,
+    "steps": 247,
+    "strict": true,
+    "task_type": "causal_lm",
+    "template": "qwen3_5",
+    "tensor_model_parallel_size": 1,
+    "train_dataloader_shuffle": true,
+    "tuner_type": "full",
+    "use_distributed_optimizer": true,
+    "weight_decay": 0.1
+  }
+}

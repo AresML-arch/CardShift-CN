@@ -1,0 +1,16 @@
+{
+  "dispatches": 10419,
+  "failed_after_retries": {},
+  "first_valid_attempt": {
+    "1": 10419
+  },
+  "input_rows": 3473,
+  "matched_order_renders": 3473,
+  "model": "internvl",
+  "planned": 10419,
+  "rubric_sha256": "9eaf2e6c67e513cc55d00dce6a526a5f9cac703ef2ba95e8ce1977bdbe9474f4",
+  "same_text_tokens_after_block_removal": 0,
+  "same_visual_length": 3473,
+  "token_order_verified": 10419,
+  "valid": 10419
+}

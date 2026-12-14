@@ -1,0 +1,4965 @@
+{
+  "data_version": "1.0.0",
+  "coverage": {
+    "valid": 10419,
+    "missing": 0
+  },
+  "absolute": {
+    "single": {
+      "text": {
+        "n": 1829,
+        "planned": 1829,
+        "positive": 904,
+        "negative": 925,
+        "correct": 948,
+        "tp": 41,
+        "tn": 907,
+        "fp": 18,
+        "fn": 863,
+        "accepted": 59,
+        "histogram": [
+          418,
+          7,
+          1345,
+          16,
+          43
+        ],
+        "accuracy": 0.5183160196828869,
+        "recall": 0.04535398230088496,
+        "specificity": 0.9805405405405405,
+        "coverage": 1.0,
+        "end_to_end": 0.5183160196828869
+      },
+      "image_last": {
+        "n": 1829,
+        "planned": 1829,
+        "positive": 904,
+        "negative": 925,
+        "correct": 954,
+        "tp": 49,
+        "tn": 905,
+        "fp": 20,
+        "fn": 855,
+        "accepted": 69,
+        "histogram": [
+          243,
+          4,
+          1513,
+          16,
+          53
+        ],
+        "accuracy": 0.5215965008201203,
+        "recall": 0.05420353982300885,
+        "specificity": 0.9783783783783784,
+        "coverage": 1.0,
+        "end_to_end": 0.5215965008201203
+      },
+      "image_first": {
+        "n": 1829,
+        "planned": 1829,
+        "positive": 904,
+        "negative": 925,
+        "correct": 1050,
+        "tp": 232,
+        "tn": 818,
+        "fp": 107,
+        "fn": 672,
+        "accepted": 339,
+        "histogram": [
+          313,
+          4,
+          1173,
+          57,
+          282
+        ],
+        "accuracy": 0.5740841990158556,
+        "recall": 0.25663716814159293,
+        "specificity": 0.8843243243243243,
+        "coverage": 1.0,
+        "end_to_end": 0.5740841990158556
+      }
+    },
+    "recall": {
+      "text": {
+        "n": 1451,
+        "planned": 1451,
+        "positive": 734,
+        "negative": 717,
+        "correct": 803,
+        "tp": 129,
+        "tn": 674,
+        "fp": 43,
+        "fn": 605,
+        "accepted": 172,
+        "histogram": [
+          239,
+          9,
+          1031,
+          43,
+          129
+        ],
+        "accuracy": 0.5534114403859407,
+        "recall": 0.17574931880108993,
+        "specificity": 0.9400278940027894,
+        "coverage": 1.0,
+        "end_to_end": 0.5534114403859407
+      },
+      "image_last": {
+        "n": 1451,
+        "planned": 1451,
+        "positive": 734,
+        "negative": 717,
+        "correct": 826,
+        "tp": 149,
+        "tn": 677,
+        "fp": 40,
+        "fn": 585,
+        "accepted": 189,
+        "histogram": [
+          182,
+          11,
+          1069,
+          19,
+          170
+        ],
+        "accuracy": 0.569262577532736,
+        "recall": 0.20299727520435967,
+        "specificity": 0.9442119944211994,
+        "coverage": 1.0,
+        "end_to_end": 0.569262577532736
+      },
+      "image_first": {
+        "n": 1451,
+        "planned": 1451,
+        "positive": 734,
+        "negative": 717,
+        "correct": 934,
+        "tp": 376,
+        "tn": 558,
+        "fp": 159,
+        "fn": 358,
+        "accepted": 535,
+        "histogram": [
+          170,
+          4,
+          742,
+          65,
+          470
+        ],
+        "accuracy": 0.6436940041350793,
+        "recall": 0.5122615803814714,
+        "specificity": 0.7782426778242678,
+        "coverage": 1.0,
+        "end_to_end": 0.6436940041350793
+      }
+    },
+    "discovery": {
+      "text": {
+        "n": 193,
+        "planned": 193,
+        "positive": 97,
+        "negative": 96,
+        "correct": 101,
+        "tp": 7,
+        "tn": 94,
+        "fp": 2,
+        "fn": 90,
+        "accepted": 9,
+        "histogram": [
+          46,
+          1,
+          137,
+          2,
+          7
+        ],
+        "accuracy": 0.5233160621761658,
+        "recall": 0.07216494845360824,
+        "specificity": 0.9791666666666666,
+        "coverage": 1.0,
+        "end_to_end": 0.5233160621761658
+      },
+      "image_last": {
+        "n": 193,
+        "planned": 193,
+        "positive": 97,
+        "negative": 96,
+        "correct": 99,
+        "tp": 7,
+        "tn": 92,
+        "fp": 4,
+        "fn": 90,
+        "accepted": 11,
+        "histogram": [
+          24,
+          1,
+          157,
+          4,
+          7
+        ],
+        "accuracy": 0.5129533678756477,
+        "recall": 0.07216494845360824,
+        "specificity": 0.9583333333333334,
+        "coverage": 1.0,
+        "end_to_end": 0.5129533678756477
+      },
+      "image_first": {
+        "n": 193,
+        "planned": 193,
+        "positive": 97,
+        "negative": 96,
+        "correct": 110,
+        "tp": 28,
+        "tn": 82,
+        "fp": 14,
+        "fn": 69,
+        "accepted": 42,
+        "histogram": [
+          31,
+          0,
+          120,
+          7,
+          35
+        ],
+        "accuracy": 0.5699481865284974,
+        "recall": 0.28865979381443296,
+        "specificity": 0.8541666666666666,
+        "coverage": 1.0,
+        "end_to_end": 0.5699481865284974
+      }
+    },
+    "outside_pilot": {
+      "text": {
+        "n": 1636,
+        "planned": 1636,
+        "positive": 807,
+        "negative": 829,
+        "correct": 847,
+        "tp": 34,
+        "tn": 813,
+        "fp": 16,
+        "fn": 773,
+        "accepted": 50,
+        "histogram": [
+          372,
+          6,
+          1208,
+          14,
+          36
+        ],
+        "accuracy": 0.5177261613691931,
+        "recall": 0.042131350681536554,
+        "specificity": 0.9806996381182147,
+        "coverage": 1.0,
+        "end_to_end": 0.5177261613691931
+      },
+      "image_last": {
+        "n": 1636,
+        "planned": 1636,
+        "positive": 807,
+        "negative": 829,
+        "correct": 855,
+        "tp": 42,
+        "tn": 813,
+        "fp": 16,
+        "fn": 765,
+        "accepted": 58,
+        "histogram": [
+          219,
+          3,
+          1356,
+          12,
+          46
+        ],
+        "accuracy": 0.5226161369193154,
+        "recall": 0.05204460966542751,
+        "specificity": 0.9806996381182147,
+        "coverage": 1.0,
+        "end_to_end": 0.5226161369193154
+      },
+      "image_first": {
+        "n": 1636,
+        "planned": 1636,
+        "positive": 807,
+        "negative": 829,
+        "correct": 940,
+        "tp": 204,
+        "tn": 736,
+        "fp": 93,
+        "fn": 603,
+        "accepted": 297,
+        "histogram": [
+          282,
+          4,
+          1053,
+          50,
+          247
+        ],
+        "accuracy": 0.5745721271393643,
+        "recall": 0.2527881040892193,
+        "specificity": 0.887816646562123,
+        "coverage": 1.0,
+        "end_to_end": 0.5745721271393643
+      }
+    },
+    "outside_pilot_products": {
+      "text": {
+        "n": 1258,
+        "planned": 1258,
+        "positive": 621,
+        "negative": 637,
+        "correct": 649,
+        "tp": 27,
+        "tn": 622,
+        "fp": 15,
+        "fn": 594,
+        "accepted": 42,
+        "histogram": [
+          283,
+          6,
+          927,
+          10,
+          32
+        ],
+        "accuracy": 0.5158982511923689,
+        "recall": 0.043478260869565216,
+        "specificity": 0.9764521193092621,
+        "coverage": 1.0,
+        "end_to_end": 0.5158982511923689
+      },
+      "image_last": {
+        "n": 1258,
+        "planned": 1258,
+        "positive": 621,
+        "negative": 637,
+        "correct": 654,
+        "tp": 29,
+        "tn": 625,
+        "fp": 12,
+        "fn": 592,
+        "accepted": 41,
+        "histogram": [
+          167,
+          3,
+          1047,
+          10,
+          31
+        ],
+        "accuracy": 0.519872813990461,
+        "recall": 0.04669887278582931,
+        "specificity": 0.9811616954474097,
+        "coverage": 1.0,
+        "end_to_end": 0.519872813990461
+      },
+      "image_first": {
+        "n": 1258,
+        "planned": 1258,
+        "positive": 621,
+        "negative": 637,
+        "correct": 721,
+        "tp": 157,
+        "tn": 564,
+        "fp": 73,
+        "fn": 464,
+        "accepted": 230,
+        "histogram": [
+          209,
+          3,
+          816,
+          37,
+          193
+        ],
+        "accuracy": 0.5731319554848967,
+        "recall": 0.2528180354267311,
+        "specificity": 0.8854003139717426,
+        "coverage": 1.0,
+        "end_to_end": 0.5731319554848967
+      }
+    },
+    "category/attribute": {
+      "text": {
+        "n": 490,
+        "planned": 490,
+        "positive": 265,
+        "negative": 225,
+        "correct": 231,
+        "tp": 15,
+        "tn": 216,
+        "fp": 9,
+        "fn": 250,
+        "accepted": 24,
+        "histogram": [
+          116,
+          2,
+          348,
+          8,
+          16
+        ],
+        "accuracy": 0.4714285714285714,
+        "recall": 0.05660377358490566,
+        "specificity": 0.96,
+        "coverage": 1.0,
+        "end_to_end": 0.4714285714285714
+      },
+      "image_last": {
+        "n": 490,
+        "planned": 490,
+        "positive": 265,
+        "negative": 225,
+        "correct": 233,
+        "tp": 15,
+        "tn": 218,
+        "fp": 7,
+        "fn": 250,
+        "accepted": 22,
+        "histogram": [
+          75,
+          2,
+          391,
+          3,
+          19
+        ],
+        "accuracy": 0.47551020408163264,
+        "recall": 0.05660377358490566,
+        "specificity": 0.9688888888888889,
+        "coverage": 1.0,
+        "end_to_end": 0.47551020408163264
+      },
+      "image_first": {
+        "n": 490,
+        "planned": 490,
+        "positive": 265,
+        "negative": 225,
+        "correct": 264,
+        "tp": 66,
+        "tn": 198,
+        "fp": 27,
+        "fn": 199,
+        "accepted": 93,
+        "histogram": [
+          79,
+          1,
+          317,
+          13,
+          80
+        ],
+        "accuracy": 0.5387755102040817,
+        "recall": 0.2490566037735849,
+        "specificity": 0.88,
+        "coverage": 1.0,
+        "end_to_end": 0.5387755102040817
+      }
+    },
+    "category/entity": {
+      "text": {
+        "n": 181,
+        "planned": 181,
+        "positive": 95,
+        "negative": 86,
+        "correct": 88,
+        "tp": 4,
+        "tn": 84,
+        "fp": 2,
+        "fn": 91,
+        "accepted": 6,
+        "histogram": [
+          46,
+          1,
+          128,
+          1,
+          5
+        ],
+        "accuracy": 0.4861878453038674,
+        "recall": 0.042105263157894736,
+        "specificity": 0.9767441860465116,
+        "coverage": 1.0,
+        "end_to_end": 0.4861878453038674
+      },
+      "image_last": {
+        "n": 181,
+        "planned": 181,
+        "positive": 95,
+        "negative": 86,
+        "correct": 91,
+        "tp": 7,
+        "tn": 84,
+        "fp": 2,
+        "fn": 88,
+        "accepted": 9,
+        "histogram": [
+          25,
+          0,
+          147,
+          4,
+          5
+        ],
+        "accuracy": 0.5027624309392266,
+        "recall": 0.07368421052631578,
+        "specificity": 0.9767441860465116,
+        "coverage": 1.0,
+        "end_to_end": 0.5027624309392266
+      },
+      "image_first": {
+        "n": 181,
+        "planned": 181,
+        "positive": 95,
+        "negative": 86,
+        "correct": 97,
+        "tp": 27,
+        "tn": 70,
+        "fp": 16,
+        "fn": 68,
+        "accepted": 43,
+        "histogram": [
+          44,
+          0,
+          94,
+          10,
+          33
+        ],
+        "accuracy": 0.5359116022099447,
+        "recall": 0.28421052631578947,
+        "specificity": 0.813953488372093,
+        "coverage": 1.0,
+        "end_to_end": 0.5359116022099447
+      }
+    },
+    "category/fit": {
+      "text": {
+        "n": 257,
+        "planned": 257,
+        "positive": 148,
+        "negative": 109,
+        "correct": 116,
+        "tp": 10,
+        "tn": 106,
+        "fp": 3,
+        "fn": 138,
+        "accepted": 13,
+        "histogram": [
+          79,
+          1,
+          164,
+          2,
+          11
+        ],
+        "accuracy": 0.45136186770428016,
+        "recall": 0.06756756756756757,
+        "specificity": 0.9724770642201835,
+        "coverage": 1.0,
+        "end_to_end": 0.45136186770428016
+      },
+      "image_last": {
+        "n": 257,
+        "planned": 257,
+        "positive": 148,
+        "negative": 109,
+        "correct": 118,
+        "tp": 10,
+        "tn": 108,
+        "fp": 1,
+        "fn": 138,
+        "accepted": 11,
+        "histogram": [
+          39,
+          0,
+          207,
+          2,
+          9
+        ],
+        "accuracy": 0.4591439688715953,
+        "recall": 0.06756756756756757,
+        "specificity": 0.9908256880733946,
+        "coverage": 1.0,
+        "end_to_end": 0.4591439688715953
+      },
+      "image_first": {
+        "n": 257,
+        "planned": 257,
+        "positive": 148,
+        "negative": 109,
+        "correct": 148,
+        "tp": 56,
+        "tn": 92,
+        "fp": 17,
+        "fn": 92,
+        "accepted": 73,
+        "histogram": [
+          43,
+          0,
+          141,
+          12,
+          61
+        ],
+        "accuracy": 0.5758754863813229,
+        "recall": 0.3783783783783784,
+        "specificity": 0.8440366972477065,
+        "coverage": 1.0,
+        "end_to_end": 0.5758754863813229
+      }
+    },
+    "category/structure": {
+      "text": {
+        "n": 659,
+        "planned": 659,
+        "positive": 270,
+        "negative": 389,
+        "correct": 393,
+        "tp": 6,
+        "tn": 387,
+        "fp": 2,
+        "fn": 264,
+        "accepted": 8,
+        "histogram": [
+          144,
+          1,
+          506,
+          1,
+          7
+        ],
+        "accuracy": 0.5963581183611533,
+        "recall": 0.022222222222222223,
+        "specificity": 0.9948586118251928,
+        "coverage": 1.0,
+        "end_to_end": 0.5963581183611533
+      },
+      "image_last": {
+        "n": 659,
+        "planned": 659,
+        "positive": 270,
+        "negative": 389,
+        "correct": 391,
+        "tp": 9,
+        "tn": 382,
+        "fp": 7,
+        "fn": 261,
+        "accepted": 16,
+        "histogram": [
+          83,
+          1,
+          559,
+          3,
+          13
+        ],
+        "accuracy": 0.5933232169954477,
+        "recall": 0.03333333333333333,
+        "specificity": 0.9820051413881749,
+        "coverage": 1.0,
+        "end_to_end": 0.5933232169954477
+      },
+      "image_first": {
+        "n": 659,
+        "planned": 659,
+        "positive": 270,
+        "negative": 389,
+        "correct": 407,
+        "tp": 53,
+        "tn": 354,
+        "fp": 35,
+        "fn": 217,
+        "accepted": 88,
+        "histogram": [
+          115,
+          2,
+          454,
+          14,
+          74
+        ],
+        "accuracy": 0.6176024279210925,
+        "recall": 0.1962962962962963,
+        "specificity": 0.910025706940874,
+        "coverage": 1.0,
+        "end_to_end": 0.6176024279210925
+      }
+    },
+    "category/style": {
+      "text": {
+        "n": 242,
+        "planned": 242,
+        "positive": 126,
+        "negative": 116,
+        "correct": 120,
+        "tp": 6,
+        "tn": 114,
+        "fp": 2,
+        "fn": 120,
+        "accepted": 8,
+        "histogram": [
+          33,
+          2,
+          199,
+          4,
+          4
+        ],
+        "accuracy": 0.49586776859504134,
+        "recall": 0.047619047619047616,
+        "specificity": 0.9827586206896551,
+        "coverage": 1.0,
+        "end_to_end": 0.49586776859504134
+      },
+      "image_last": {
+        "n": 242,
+        "planned": 242,
+        "positive": 126,
+        "negative": 116,
+        "correct": 121,
+        "tp": 8,
+        "tn": 113,
+        "fp": 3,
+        "fn": 118,
+        "accepted": 11,
+        "histogram": [
+          21,
+          1,
+          209,
+          4,
+          7
+        ],
+        "accuracy": 0.5,
+        "recall": 0.06349206349206349,
+        "specificity": 0.9741379310344828,
+        "coverage": 1.0,
+        "end_to_end": 0.5
+      },
+      "image_first": {
+        "n": 242,
+        "planned": 242,
+        "positive": 126,
+        "negative": 116,
+        "correct": 134,
+        "tp": 30,
+        "tn": 104,
+        "fp": 12,
+        "fn": 96,
+        "accepted": 42,
+        "histogram": [
+          32,
+          1,
+          167,
+          8,
+          34
+        ],
+        "accuracy": 0.5537190082644629,
+        "recall": 0.23809523809523808,
+        "specificity": 0.896551724137931,
+        "coverage": 1.0,
+        "end_to_end": 0.5537190082644629
+      }
+    }
+  },
+  "matched": {
+    "image_last_minus_text": {
+      "arms": {
+        "txt": "text",
+        "img": "image_last"
+      },
+      "accuracy": {
+        "single": {
+          "planned": 1829,
+          "n": 1829,
+          "flips": 94,
+          "text": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 948,
+            "tp": 41,
+            "tn": 907,
+            "fp": 18,
+            "fn": 863,
+            "accepted": 59,
+            "histogram": [
+              418,
+              7,
+              1345,
+              16,
+              43
+            ],
+            "accuracy": 0.5183160196828869,
+            "recall": 0.04535398230088496,
+            "specificity": 0.9805405405405405,
+            "coverage": 1.0,
+            "end_to_end": 0.5183160196828869
+          },
+          "image_last": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 954,
+            "tp": 49,
+            "tn": 905,
+            "fp": 20,
+            "fn": 855,
+            "accepted": 69,
+            "histogram": [
+              243,
+              4,
+              1513,
+              16,
+              53
+            ],
+            "accuracy": 0.5215965008201203,
+            "recall": 0.05420353982300885,
+            "specificity": 0.9783783783783784,
+            "coverage": 1.0,
+            "end_to_end": 0.5215965008201203
+          },
+          "overall": {
+            "n": 1829,
+            "k": 721,
+            "mean": 0.0032804811372334607,
+            "ci": [
+              -0.006159187175791783,
+              0.012355662306067617
+            ]
+          },
+          "positive": {
+            "n": 904,
+            "k": 620,
+            "mean": 0.008849557522123894,
+            "ci": [
+              -0.0088008800880088,
+              0.026520805418402738
+            ]
+          },
+          "negative": {
+            "n": 925,
+            "k": 573,
+            "mean": -0.002162162162162162,
+            "ci": [
+              -0.0135558756473021,
+              0.008724100327153763
+            ]
+          }
+        },
+        "recall": {
+          "planned": 1451,
+          "n": 1451,
+          "flips": 195,
+          "text": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 803,
+            "tp": 129,
+            "tn": 674,
+            "fp": 43,
+            "fn": 605,
+            "accepted": 172,
+            "histogram": [
+              239,
+              9,
+              1031,
+              43,
+              129
+            ],
+            "accuracy": 0.5534114403859407,
+            "recall": 0.17574931880108993,
+            "specificity": 0.9400278940027894,
+            "coverage": 1.0,
+            "end_to_end": 0.5534114403859407
+          },
+          "image_last": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 826,
+            "tp": 149,
+            "tn": 677,
+            "fp": 40,
+            "fn": 585,
+            "accepted": 189,
+            "histogram": [
+              182,
+              11,
+              1069,
+              19,
+              170
+            ],
+            "accuracy": 0.569262577532736,
+            "recall": 0.20299727520435967,
+            "specificity": 0.9442119944211994,
+            "coverage": 1.0,
+            "end_to_end": 0.569262577532736
+          },
+          "overall": {
+            "n": 1451,
+            "k": 469,
+            "mean": 0.015851137146795313,
+            "ci": [
+              -0.0048214367362801915,
+              0.03683911724566749
+            ]
+          },
+          "positive": {
+            "n": 734,
+            "k": 325,
+            "mean": 0.027247956403269755,
+            "ci": [
+              -0.008177783480643384,
+              0.06658344003414425
+            ]
+          },
+          "negative": {
+            "n": 717,
+            "k": 335,
+            "mean": 0.0041841004184100415,
+            "ci": [
+              -0.01808066759388039,
+              0.0263531118828657
+            ]
+          }
+        },
+        "discovery": {
+          "planned": 193,
+          "n": 193,
+          "flips": 12,
+          "text": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 101,
+            "tp": 7,
+            "tn": 94,
+            "fp": 2,
+            "fn": 90,
+            "accepted": 9,
+            "histogram": [
+              46,
+              1,
+              137,
+              2,
+              7
+            ],
+            "accuracy": 0.5233160621761658,
+            "recall": 0.07216494845360824,
+            "specificity": 0.9791666666666666,
+            "coverage": 1.0,
+            "end_to_end": 0.5233160621761658
+          },
+          "image_last": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 99,
+            "tp": 7,
+            "tn": 92,
+            "fp": 4,
+            "fn": 90,
+            "accepted": 11,
+            "histogram": [
+              24,
+              1,
+              157,
+              4,
+              7
+            ],
+            "accuracy": 0.5129533678756477,
+            "recall": 0.07216494845360824,
+            "specificity": 0.9583333333333334,
+            "coverage": 1.0,
+            "end_to_end": 0.5129533678756477
+          },
+          "overall": {
+            "n": 193,
+            "k": 193,
+            "mean": -0.010362694300518135,
+            "ci": [
+              -0.04158031088082901,
+              0.025906735751295335
+            ]
+          },
+          "positive": {
+            "n": 97,
+            "k": 97,
+            "mean": 0.0,
+            "ci": [
+              -0.061855670103092786,
+              0.05154639175257732
+            ]
+          },
+          "negative": {
+            "n": 96,
+            "k": 96,
+            "mean": -0.020833333333333332,
+            "ci": [
+              -0.0625,
+              0.020833333333333332
+            ]
+          }
+        },
+        "outside_pilot": {
+          "planned": 1636,
+          "n": 1636,
+          "flips": 82,
+          "text": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 847,
+            "tp": 34,
+            "tn": 813,
+            "fp": 16,
+            "fn": 773,
+            "accepted": 50,
+            "histogram": [
+              372,
+              6,
+              1208,
+              14,
+              36
+            ],
+            "accuracy": 0.5177261613691931,
+            "recall": 0.042131350681536554,
+            "specificity": 0.9806996381182147,
+            "coverage": 1.0,
+            "end_to_end": 0.5177261613691931
+          },
+          "image_last": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 855,
+            "tp": 42,
+            "tn": 813,
+            "fp": 16,
+            "fn": 765,
+            "accepted": 58,
+            "histogram": [
+              219,
+              3,
+              1356,
+              12,
+              46
+            ],
+            "accuracy": 0.5226161369193154,
+            "recall": 0.05204460966542751,
+            "specificity": 0.9806996381182147,
+            "coverage": 1.0,
+            "end_to_end": 0.5226161369193154
+          },
+          "overall": {
+            "n": 1636,
+            "k": 688,
+            "mean": 0.004889975550122249,
+            "ci": [
+              -0.004359959618977668,
+              0.01457688027450616
+            ]
+          },
+          "positive": {
+            "n": 807,
+            "k": 566,
+            "mean": 0.009913258983890954,
+            "ci": [
+              -0.008568193954448364,
+              0.029940680436879048
+            ]
+          },
+          "negative": {
+            "n": 829,
+            "k": 530,
+            "mean": 0.0,
+            "ci": [
+              -0.012691879641433456,
+              0.012004801920768308
+            ]
+          }
+        },
+        "outside_pilot_products": {
+          "planned": 1258,
+          "n": 1258,
+          "flips": 61,
+          "text": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 649,
+            "tp": 27,
+            "tn": 622,
+            "fp": 15,
+            "fn": 594,
+            "accepted": 42,
+            "histogram": [
+              283,
+              6,
+              927,
+              10,
+              32
+            ],
+            "accuracy": 0.5158982511923689,
+            "recall": 0.043478260869565216,
+            "specificity": 0.9764521193092621,
+            "coverage": 1.0,
+            "end_to_end": 0.5158982511923689
+          },
+          "image_last": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 654,
+            "tp": 29,
+            "tn": 625,
+            "fp": 12,
+            "fn": 592,
+            "accepted": 41,
+            "histogram": [
+              167,
+              3,
+              1047,
+              10,
+              31
+            ],
+            "accuracy": 0.519872813990461,
+            "recall": 0.04669887278582931,
+            "specificity": 0.9811616954474097,
+            "coverage": 1.0,
+            "end_to_end": 0.519872813990461
+          },
+          "overall": {
+            "n": 1258,
+            "k": 528,
+            "mean": 0.00397456279809221,
+            "ci": [
+              -0.006612256095469977,
+              0.014682492083293346
+            ]
+          },
+          "positive": {
+            "n": 621,
+            "k": 442,
+            "mean": 0.00322061191626409,
+            "ci": [
+              -0.01592420178994098,
+              0.02384737678855326
+            ]
+          },
+          "negative": {
+            "n": 637,
+            "k": 405,
+            "mean": 0.004709576138147566,
+            "ci": [
+              -0.009509093653309184,
+              0.018376722817764167
+            ]
+          }
+        },
+        "category/attribute": {
+          "planned": 490,
+          "n": 490,
+          "flips": 30,
+          "text": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 231,
+            "tp": 15,
+            "tn": 216,
+            "fp": 9,
+            "fn": 250,
+            "accepted": 24,
+            "histogram": [
+              116,
+              2,
+              348,
+              8,
+              16
+            ],
+            "accuracy": 0.4714285714285714,
+            "recall": 0.05660377358490566,
+            "specificity": 0.96,
+            "coverage": 1.0,
+            "end_to_end": 0.4714285714285714
+          },
+          "image_last": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 233,
+            "tp": 15,
+            "tn": 218,
+            "fp": 7,
+            "fn": 250,
+            "accepted": 22,
+            "histogram": [
+              75,
+              2,
+              391,
+              3,
+              19
+            ],
+            "accuracy": 0.47551020408163264,
+            "recall": 0.05660377358490566,
+            "specificity": 0.9688888888888889,
+            "coverage": 1.0,
+            "end_to_end": 0.47551020408163264
+          },
+          "overall": {
+            "n": 490,
+            "k": 291,
+            "mean": 0.004081632653061225,
+            "ci": [
+              -0.01417004048582996,
+              0.022132796780684104
+            ]
+          },
+          "positive": {
+            "n": 265,
+            "k": 236,
+            "mean": 0.0,
+            "ci": [
+              -0.03731692660294035,
+              0.03704047914085087
+            ]
+          },
+          "negative": {
+            "n": 225,
+            "k": 206,
+            "mean": 0.008888888888888889,
+            "ci": [
+              -0.017316017316017316,
+              0.034782608695652174
+            ]
+          }
+        },
+        "category/entity": {
+          "planned": 181,
+          "n": 181,
+          "flips": 11,
+          "text": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 88,
+            "tp": 4,
+            "tn": 84,
+            "fp": 2,
+            "fn": 91,
+            "accepted": 6,
+            "histogram": [
+              46,
+              1,
+              128,
+              1,
+              5
+            ],
+            "accuracy": 0.4861878453038674,
+            "recall": 0.042105263157894736,
+            "specificity": 0.9767441860465116,
+            "coverage": 1.0,
+            "end_to_end": 0.4861878453038674
+          },
+          "image_last": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 91,
+            "tp": 7,
+            "tn": 84,
+            "fp": 2,
+            "fn": 88,
+            "accepted": 9,
+            "histogram": [
+              25,
+              0,
+              147,
+              4,
+              5
+            ],
+            "accuracy": 0.5027624309392266,
+            "recall": 0.07368421052631578,
+            "specificity": 0.9767441860465116,
+            "coverage": 1.0,
+            "end_to_end": 0.5027624309392266
+          },
+          "overall": {
+            "n": 181,
+            "k": 118,
+            "mean": 0.016574585635359115,
+            "ci": [
+              -0.018573690270581457,
+              0.05181871274970796
+            ]
+          },
+          "positive": {
+            "n": 95,
+            "k": 90,
+            "mean": 0.031578947368421054,
+            "ci": [
+              -0.031578947368421054,
+              0.09278350515463918
+            ]
+          },
+          "negative": {
+            "n": 86,
+            "k": 82,
+            "mean": 0.0,
+            "ci": [
+              -0.03488372093023256,
+              0.03488372093023256
+            ]
+          }
+        },
+        "category/fit": {
+          "planned": 257,
+          "n": 257,
+          "flips": 16,
+          "text": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 116,
+            "tp": 10,
+            "tn": 106,
+            "fp": 3,
+            "fn": 138,
+            "accepted": 13,
+            "histogram": [
+              79,
+              1,
+              164,
+              2,
+              11
+            ],
+            "accuracy": 0.45136186770428016,
+            "recall": 0.06756756756756757,
+            "specificity": 0.9724770642201835,
+            "coverage": 1.0,
+            "end_to_end": 0.45136186770428016
+          },
+          "image_last": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 118,
+            "tp": 10,
+            "tn": 108,
+            "fp": 1,
+            "fn": 138,
+            "accepted": 11,
+            "histogram": [
+              39,
+              0,
+              207,
+              2,
+              9
+            ],
+            "accuracy": 0.4591439688715953,
+            "recall": 0.06756756756756757,
+            "specificity": 0.9908256880733946,
+            "coverage": 1.0,
+            "end_to_end": 0.4591439688715953
+          },
+          "overall": {
+            "n": 257,
+            "k": 151,
+            "mean": 0.007782101167315175,
+            "ci": [
+              -0.020002008032128513,
+              0.03734439834024896
+            ]
+          },
+          "positive": {
+            "n": 148,
+            "k": 127,
+            "mean": 0.0,
+            "ci": [
+              -0.04730534105534106,
+              0.04697986577181208
+            ]
+          },
+          "negative": {
+            "n": 109,
+            "k": 91,
+            "mean": 0.01834862385321101,
+            "ci": [
+              -0.01818181818181818,
+              0.05504587155963303
+            ]
+          }
+        },
+        "category/structure": {
+          "planned": 659,
+          "n": 659,
+          "flips": 20,
+          "text": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 393,
+            "tp": 6,
+            "tn": 387,
+            "fp": 2,
+            "fn": 264,
+            "accepted": 8,
+            "histogram": [
+              144,
+              1,
+              506,
+              1,
+              7
+            ],
+            "accuracy": 0.5963581183611533,
+            "recall": 0.022222222222222223,
+            "specificity": 0.9948586118251928,
+            "coverage": 1.0,
+            "end_to_end": 0.5963581183611533
+          },
+          "image_last": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 391,
+            "tp": 9,
+            "tn": 382,
+            "fp": 7,
+            "fn": 261,
+            "accepted": 16,
+            "histogram": [
+              83,
+              1,
+              559,
+              3,
+              13
+            ],
+            "accuracy": 0.5933232169954477,
+            "recall": 0.03333333333333333,
+            "specificity": 0.9820051413881749,
+            "coverage": 1.0,
+            "end_to_end": 0.5933232169954477
+          },
+          "overall": {
+            "n": 659,
+            "k": 368,
+            "mean": -0.0030349013657056147,
+            "ci": [
+              -0.014251600866187103,
+              0.007729783689029159
+            ]
+          },
+          "positive": {
+            "n": 270,
+            "k": 228,
+            "mean": 0.011111111111111112,
+            "ci": [
+              -0.011153456694224047,
+              0.03637366310160422
+            ]
+          },
+          "negative": {
+            "n": 389,
+            "k": 300,
+            "mean": -0.012853470437017995,
+            "ci": [
+              -0.030616169544740973,
+              0.00261797281884267
+            ]
+          }
+        },
+        "category/style": {
+          "planned": 242,
+          "n": 242,
+          "flips": 17,
+          "text": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 120,
+            "tp": 6,
+            "tn": 114,
+            "fp": 2,
+            "fn": 120,
+            "accepted": 8,
+            "histogram": [
+              33,
+              2,
+              199,
+              4,
+              4
+            ],
+            "accuracy": 0.49586776859504134,
+            "recall": 0.047619047619047616,
+            "specificity": 0.9827586206896551,
+            "coverage": 1.0,
+            "end_to_end": 0.49586776859504134
+          },
+          "image_last": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 121,
+            "tp": 8,
+            "tn": 113,
+            "fp": 3,
+            "fn": 118,
+            "accepted": 11,
+            "histogram": [
+              21,
+              1,
+              209,
+              4,
+              7
+            ],
+            "accuracy": 0.5,
+            "recall": 0.06349206349206349,
+            "specificity": 0.9741379310344828,
+            "coverage": 1.0,
+            "end_to_end": 0.5
+          },
+          "overall": {
+            "n": 242,
+            "k": 154,
+            "mean": 0.004132231404958678,
+            "ci": [
+              -0.026923076923076925,
+              0.03643724696356275
+            ]
+          },
+          "positive": {
+            "n": 126,
+            "k": 119,
+            "mean": 0.015873015873015872,
+            "ci": [
+              -0.038468992248062016,
+              0.072
+            ]
+          },
+          "negative": {
+            "n": 116,
+            "k": 103,
+            "mean": -0.008620689655172414,
+            "ci": [
+              -0.04505528255528255,
+              0.02654867256637168
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "planned": 726,
+          "n": 726,
+          "txt": {
+            "first": 23,
+            "second": 715,
+            "joint": 18,
+            "both_wrong": 6,
+            "same": 702,
+            "both_accept": 5,
+            "both_reject": 697,
+            "endpoint_correct": 738,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.024793388429752067,
+              "ci": [
+                0.011781599237633198,
+                0.039674403592425564
+              ]
+            },
+            "repaired_expected_count": 22.442032792825437
+          },
+          "img": {
+            "first": 35,
+            "second": 714,
+            "joint": 30,
+            "both_wrong": 7,
+            "same": 689,
+            "both_accept": 5,
+            "both_reject": 684,
+            "endpoint_correct": 749,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.04132231404958678,
+              "ci": [
+                0.025063492696389626,
+                0.05882559194785907
+              ]
+            },
+            "repaired_expected_count": 34.57311395009556
+          },
+          "diff": {
+            "n": 726,
+            "k": 400,
+            "mean": 0.01652892561983471,
+            "ci": [
+              -0.00260181092636906,
+              0.0353619310737225
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.02583333333333333,
+              "ci": [
+                0.013322916666666667,
+                0.04125
+              ]
+            },
+            "img": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.043125,
+              "ci": [
+                0.026661458333333332,
+                0.06083333333333333
+              ]
+            },
+            "diff": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.017291666666666667,
+              "ci": [
+                -0.0016666666666666668,
+                0.03646354166666664
+              ]
+            }
+          }
+        },
+        "one_character": {
+          "planned": 21,
+          "n": 21,
+          "txt": {
+            "first": 2,
+            "second": 19,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 21,
+            "both_accept": 2,
+            "both_reject": 19,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 1.6666666666666667
+          },
+          "img": {
+            "first": 0,
+            "second": 21,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 21,
+            "both_accept": 0,
+            "both_reject": 21,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.0
+          },
+          "diff": {
+            "n": 21,
+            "k": 21,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "img": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "diff": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "photo": {
+          "planned": 6,
+          "n": 6,
+          "txt": {
+            "first": 1,
+            "second": 5,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 6,
+            "both_accept": 1,
+            "both_reject": 5,
+            "endpoint_correct": 6,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.8
+          },
+          "img": {
+            "first": 0,
+            "second": 6,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 6,
+            "both_accept": 0,
+            "both_reject": 6,
+            "endpoint_correct": 6,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.0
+          },
+          "diff": {
+            "n": 6,
+            "k": 6,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "img": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "diff": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "frame": {
+          "planned": 193,
+          "n": 193,
+          "txt": {
+            "first": 101,
+            "second": 100,
+            "joint": 99,
+            "both_wrong": 91,
+            "same": 190,
+            "both_accept": 7,
+            "both_reject": 183,
+            "endpoint_correct": 201,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5129533678756477,
+              "ci": [
+                0.44559585492227977,
+                0.5803108808290155
+              ]
+            }
+          },
+          "img": {
+            "first": 99,
+            "second": 102,
+            "joint": 98,
+            "both_wrong": 90,
+            "same": 188,
+            "both_accept": 8,
+            "both_reject": 180,
+            "endpoint_correct": 201,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5077720207253886,
+              "ci": [
+                0.44041450777202074,
+                0.5803108808290155
+              ]
+            }
+          },
+          "diff": {
+            "n": 193,
+            "k": 193,
+            "mean": -0.0051813471502590676,
+            "ci": [
+              -0.03626943005181347,
+              0.031088082901554404
+            ]
+          }
+        }
+      },
+      "lists": {
+        "eligible": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 112,
+            "equal": 141,
+            "binary_change": 94,
+            "changed_but_equal": 47,
+            "lost_top": 19,
+            "gained_top": 14,
+            "incomplete": 196,
+            "all_positive": 61,
+            "improved": 30,
+            "worse": 40,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lex": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          },
+          "txt": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8677198875397613,
+            "ci": [
+              0.8439190947226379,
+              0.8916635907411211
+            ]
+          },
+          "img": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8594097102642775,
+            "ci": [
+              0.8343291850326033,
+              0.8833650036676226
+            ]
+          },
+          "diff": {
+            "n": 211,
+            "k": 211,
+            "mean": -0.008310177275483928,
+            "ci": [
+              -0.027035136415262246,
+              0.011364473069766274
+            ]
+          },
+          "vs_lex": {
+            "n": 211,
+            "k": 211,
+            "mean": -0.015790308509585738,
+            "ci": [
+              -0.04027855839924783,
+              0.008214295444512559
+            ]
+          }
+        },
+        "mixed": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 82,
+            "equal": 80,
+            "binary_change": 67,
+            "changed_but_equal": 20,
+            "lost_top": 19,
+            "gained_top": 14,
+            "incomplete": 196,
+            "all_positive": 61,
+            "improved": 30,
+            "worse": 40,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lex": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          },
+          "txt": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8139259751392643,
+            "ci": [
+              0.7844089777445197,
+              0.8426566380898572
+            ]
+          },
+          "img": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8022363257717503,
+            "ci": [
+              0.772716715876026,
+              0.8325005684082986
+            ]
+          },
+          "diff": {
+            "n": 150,
+            "k": 150,
+            "mean": -0.011689649367514059,
+            "ci": [
+              -0.03841115547123028,
+              0.01622413585747351
+            ]
+          },
+          "vs_lex": {
+            "n": 150,
+            "k": 150,
+            "mean": -0.022211700636817273,
+            "ci": [
+              -0.055669496352984724,
+              0.011493759203193905
+            ]
+          }
+        }
+      }
+    },
+    "image_last_minus_image_first": {
+      "arms": {
+        "txt": "image_first",
+        "img": "image_last"
+      },
+      "accuracy": {
+        "single": {
+          "planned": 1829,
+          "n": 1829,
+          "flips": 326,
+          "image_first": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 1050,
+            "tp": 232,
+            "tn": 818,
+            "fp": 107,
+            "fn": 672,
+            "accepted": 339,
+            "histogram": [
+              313,
+              4,
+              1173,
+              57,
+              282
+            ],
+            "accuracy": 0.5740841990158556,
+            "recall": 0.25663716814159293,
+            "specificity": 0.8843243243243243,
+            "coverage": 1.0,
+            "end_to_end": 0.5740841990158556
+          },
+          "image_last": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 954,
+            "tp": 49,
+            "tn": 905,
+            "fp": 20,
+            "fn": 855,
+            "accepted": 69,
+            "histogram": [
+              243,
+              4,
+              1513,
+              16,
+              53
+            ],
+            "accuracy": 0.5215965008201203,
+            "recall": 0.05420353982300885,
+            "specificity": 0.9783783783783784,
+            "coverage": 1.0,
+            "end_to_end": 0.5215965008201203
+          },
+          "overall": {
+            "n": 1829,
+            "k": 721,
+            "mean": -0.05248769819573537,
+            "ci": [
+              -0.07044967535572143,
+              -0.035516815817956245
+            ]
+          },
+          "positive": {
+            "n": 904,
+            "k": 620,
+            "mean": -0.20243362831858408,
+            "ci": [
+              -0.23442849502957092,
+              -0.17169777177044931
+            ]
+          },
+          "negative": {
+            "n": 925,
+            "k": 573,
+            "mean": 0.09405405405405405,
+            "ci": [
+              0.07350827961440652,
+              0.11555277933225726
+            ]
+          }
+        },
+        "recall": {
+          "planned": 1451,
+          "n": 1451,
+          "flips": 448,
+          "image_first": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 934,
+            "tp": 376,
+            "tn": 558,
+            "fp": 159,
+            "fn": 358,
+            "accepted": 535,
+            "histogram": [
+              170,
+              4,
+              742,
+              65,
+              470
+            ],
+            "accuracy": 0.6436940041350793,
+            "recall": 0.5122615803814714,
+            "specificity": 0.7782426778242678,
+            "coverage": 1.0,
+            "end_to_end": 0.6436940041350793
+          },
+          "image_last": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 826,
+            "tp": 149,
+            "tn": 677,
+            "fp": 40,
+            "fn": 585,
+            "accepted": 189,
+            "histogram": [
+              182,
+              11,
+              1069,
+              19,
+              170
+            ],
+            "accuracy": 0.569262577532736,
+            "recall": 0.20299727520435967,
+            "specificity": 0.9442119944211994,
+            "coverage": 1.0,
+            "end_to_end": 0.569262577532736
+          },
+          "overall": {
+            "n": 1451,
+            "k": 469,
+            "mean": -0.07443142660234321,
+            "ci": [
+              -0.10641770460434291,
+              -0.042417540993905926
+            ]
+          },
+          "positive": {
+            "n": 734,
+            "k": 325,
+            "mean": -0.30926430517711173,
+            "ci": [
+              -0.3561528545084031,
+              -0.25920295201496135
+            ]
+          },
+          "negative": {
+            "n": 717,
+            "k": 335,
+            "mean": 0.16596931659693165,
+            "ci": [
+              0.13295615275813297,
+              0.2002840909090909
+            ]
+          }
+        },
+        "discovery": {
+          "planned": 193,
+          "n": 193,
+          "flips": 39,
+          "image_first": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 110,
+            "tp": 28,
+            "tn": 82,
+            "fp": 14,
+            "fn": 69,
+            "accepted": 42,
+            "histogram": [
+              31,
+              0,
+              120,
+              7,
+              35
+            ],
+            "accuracy": 0.5699481865284974,
+            "recall": 0.28865979381443296,
+            "specificity": 0.8541666666666666,
+            "coverage": 1.0,
+            "end_to_end": 0.5699481865284974
+          },
+          "image_last": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 99,
+            "tp": 7,
+            "tn": 92,
+            "fp": 4,
+            "fn": 90,
+            "accepted": 11,
+            "histogram": [
+              24,
+              1,
+              157,
+              4,
+              7
+            ],
+            "accuracy": 0.5129533678756477,
+            "recall": 0.07216494845360824,
+            "specificity": 0.9583333333333334,
+            "coverage": 1.0,
+            "end_to_end": 0.5129533678756477
+          },
+          "overall": {
+            "n": 193,
+            "k": 193,
+            "mean": -0.05699481865284974,
+            "ci": [
+              -0.11917098445595854,
+              0.0051813471502590676
+            ]
+          },
+          "positive": {
+            "n": 97,
+            "k": 97,
+            "mean": -0.21649484536082475,
+            "ci": [
+              -0.30927835051546393,
+              -0.12371134020618557
+            ]
+          },
+          "negative": {
+            "n": 96,
+            "k": 96,
+            "mean": 0.10416666666666667,
+            "ci": [
+              0.041666666666666664,
+              0.17708333333333334
+            ]
+          }
+        },
+        "outside_pilot": {
+          "planned": 1636,
+          "n": 1636,
+          "flips": 287,
+          "image_first": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 940,
+            "tp": 204,
+            "tn": 736,
+            "fp": 93,
+            "fn": 603,
+            "accepted": 297,
+            "histogram": [
+              282,
+              4,
+              1053,
+              50,
+              247
+            ],
+            "accuracy": 0.5745721271393643,
+            "recall": 0.2527881040892193,
+            "specificity": 0.887816646562123,
+            "coverage": 1.0,
+            "end_to_end": 0.5745721271393643
+          },
+          "image_last": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 855,
+            "tp": 42,
+            "tn": 813,
+            "fp": 16,
+            "fn": 765,
+            "accepted": 58,
+            "histogram": [
+              219,
+              3,
+              1356,
+              12,
+              46
+            ],
+            "accuracy": 0.5226161369193154,
+            "recall": 0.05204460966542751,
+            "specificity": 0.9806996381182147,
+            "coverage": 1.0,
+            "end_to_end": 0.5226161369193154
+          },
+          "overall": {
+            "n": 1636,
+            "k": 688,
+            "mean": -0.0519559902200489,
+            "ci": [
+              -0.07022139126187957,
+              -0.03419962686567166
+            ]
+          },
+          "positive": {
+            "n": 807,
+            "k": 566,
+            "mean": -0.20074349442379183,
+            "ci": [
+              -0.23313187900561735,
+              -0.16849363507779352
+            ]
+          },
+          "negative": {
+            "n": 829,
+            "k": 530,
+            "mean": 0.09288299155609167,
+            "ci": [
+              0.07055923429934234,
+              0.11463414634146342
+            ]
+          }
+        },
+        "outside_pilot_products": {
+          "planned": 1258,
+          "n": 1258,
+          "flips": 217,
+          "image_first": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 721,
+            "tp": 157,
+            "tn": 564,
+            "fp": 73,
+            "fn": 464,
+            "accepted": 230,
+            "histogram": [
+              209,
+              3,
+              816,
+              37,
+              193
+            ],
+            "accuracy": 0.5731319554848967,
+            "recall": 0.2528180354267311,
+            "specificity": 0.8854003139717426,
+            "coverage": 1.0,
+            "end_to_end": 0.5731319554848967
+          },
+          "image_last": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 654,
+            "tp": 29,
+            "tn": 625,
+            "fp": 12,
+            "fn": 592,
+            "accepted": 41,
+            "histogram": [
+              167,
+              3,
+              1047,
+              10,
+              31
+            ],
+            "accuracy": 0.519872813990461,
+            "recall": 0.04669887278582931,
+            "specificity": 0.9811616954474097,
+            "coverage": 1.0,
+            "end_to_end": 0.519872813990461
+          },
+          "overall": {
+            "n": 1258,
+            "k": 528,
+            "mean": -0.05325914149443561,
+            "ci": [
+              -0.07371859805510535,
+              -0.03296445338698861
+            ]
+          },
+          "positive": {
+            "n": 621,
+            "k": 442,
+            "mean": -0.20611916264090177,
+            "ci": [
+              -0.24342212762297902,
+              -0.17045363197895352
+            ]
+          },
+          "negative": {
+            "n": 637,
+            "k": 405,
+            "mean": 0.09576138147566719,
+            "ci": [
+              0.0708886520011629,
+              0.12135797235023038
+            ]
+          }
+        },
+        "category/attribute": {
+          "planned": 490,
+          "n": 490,
+          "flips": 87,
+          "image_first": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 264,
+            "tp": 66,
+            "tn": 198,
+            "fp": 27,
+            "fn": 199,
+            "accepted": 93,
+            "histogram": [
+              79,
+              1,
+              317,
+              13,
+              80
+            ],
+            "accuracy": 0.5387755102040817,
+            "recall": 0.2490566037735849,
+            "specificity": 0.88,
+            "coverage": 1.0,
+            "end_to_end": 0.5387755102040817
+          },
+          "image_last": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 233,
+            "tp": 15,
+            "tn": 218,
+            "fp": 7,
+            "fn": 250,
+            "accepted": 22,
+            "histogram": [
+              75,
+              2,
+              391,
+              3,
+              19
+            ],
+            "accuracy": 0.47551020408163264,
+            "recall": 0.05660377358490566,
+            "specificity": 0.9688888888888889,
+            "coverage": 1.0,
+            "end_to_end": 0.47551020408163264
+          },
+          "overall": {
+            "n": 490,
+            "k": 291,
+            "mean": -0.06326530612244897,
+            "ci": [
+              -0.09552845528455285,
+              -0.03010634171568945
+            ]
+          },
+          "positive": {
+            "n": 265,
+            "k": 236,
+            "mean": -0.19245283018867926,
+            "ci": [
+              -0.24719101123595505,
+              -0.13962264150943396
+            ]
+          },
+          "negative": {
+            "n": 225,
+            "k": 206,
+            "mean": 0.08888888888888889,
+            "ci": [
+              0.048672566371681415,
+              0.1306399740351705
+            ]
+          }
+        },
+        "category/entity": {
+          "planned": 181,
+          "n": 181,
+          "flips": 44,
+          "image_first": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 97,
+            "tp": 27,
+            "tn": 70,
+            "fp": 16,
+            "fn": 68,
+            "accepted": 43,
+            "histogram": [
+              44,
+              0,
+              94,
+              10,
+              33
+            ],
+            "accuracy": 0.5359116022099447,
+            "recall": 0.28421052631578947,
+            "specificity": 0.813953488372093,
+            "coverage": 1.0,
+            "end_to_end": 0.5359116022099447
+          },
+          "image_last": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 91,
+            "tp": 7,
+            "tn": 84,
+            "fp": 2,
+            "fn": 88,
+            "accepted": 9,
+            "histogram": [
+              25,
+              0,
+              147,
+              4,
+              5
+            ],
+            "accuracy": 0.5027624309392266,
+            "recall": 0.07368421052631578,
+            "specificity": 0.9767441860465116,
+            "coverage": 1.0,
+            "end_to_end": 0.5027624309392266
+          },
+          "overall": {
+            "n": 181,
+            "k": 118,
+            "mean": -0.03314917127071823,
+            "ci": [
+              -0.10258152173913043,
+              0.03278688524590164
+            ]
+          },
+          "positive": {
+            "n": 95,
+            "k": 90,
+            "mean": -0.21052631578947367,
+            "ci": [
+              -0.3118447580645161,
+              -0.10752688172043011
+            ]
+          },
+          "negative": {
+            "n": 86,
+            "k": 82,
+            "mean": 0.16279069767441862,
+            "ci": [
+              0.07954545454545454,
+              0.25
+            ]
+          }
+        },
+        "category/fit": {
+          "planned": 257,
+          "n": 257,
+          "flips": 64,
+          "image_first": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 148,
+            "tp": 56,
+            "tn": 92,
+            "fp": 17,
+            "fn": 92,
+            "accepted": 73,
+            "histogram": [
+              43,
+              0,
+              141,
+              12,
+              61
+            ],
+            "accuracy": 0.5758754863813229,
+            "recall": 0.3783783783783784,
+            "specificity": 0.8440366972477065,
+            "coverage": 1.0,
+            "end_to_end": 0.5758754863813229
+          },
+          "image_last": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 118,
+            "tp": 10,
+            "tn": 108,
+            "fp": 1,
+            "fn": 138,
+            "accepted": 11,
+            "histogram": [
+              39,
+              0,
+              207,
+              2,
+              9
+            ],
+            "accuracy": 0.4591439688715953,
+            "recall": 0.06756756756756757,
+            "specificity": 0.9908256880733946,
+            "coverage": 1.0,
+            "end_to_end": 0.4591439688715953
+          },
+          "overall": {
+            "n": 257,
+            "k": 151,
+            "mean": -0.11673151750972763,
+            "ci": [
+              -0.17201372549019606,
+              -0.06477079796264859
+            ]
+          },
+          "positive": {
+            "n": 148,
+            "k": 127,
+            "mean": -0.3108108108108108,
+            "ci": [
+              -0.3972602739726027,
+              -0.22971565315315323
+            ]
+          },
+          "negative": {
+            "n": 109,
+            "k": 91,
+            "mean": 0.14678899082568808,
+            "ci": [
+              0.08653846153846154,
+              0.21238938053097345
+            ]
+          }
+        },
+        "category/structure": {
+          "planned": 659,
+          "n": 659,
+          "flips": 86,
+          "image_first": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 407,
+            "tp": 53,
+            "tn": 354,
+            "fp": 35,
+            "fn": 217,
+            "accepted": 88,
+            "histogram": [
+              115,
+              2,
+              454,
+              14,
+              74
+            ],
+            "accuracy": 0.6176024279210925,
+            "recall": 0.1962962962962963,
+            "specificity": 0.910025706940874,
+            "coverage": 1.0,
+            "end_to_end": 0.6176024279210925
+          },
+          "image_last": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 391,
+            "tp": 9,
+            "tn": 382,
+            "fp": 7,
+            "fn": 261,
+            "accepted": 16,
+            "histogram": [
+              83,
+              1,
+              559,
+              3,
+              13
+            ],
+            "accuracy": 0.5933232169954477,
+            "recall": 0.03333333333333333,
+            "specificity": 0.9820051413881749,
+            "coverage": 1.0,
+            "end_to_end": 0.5933232169954477
+          },
+          "overall": {
+            "n": 659,
+            "k": 368,
+            "mean": -0.024279210925644917,
+            "ci": [
+              -0.04985082795910253,
+              -0.0015128021719357746
+            ]
+          },
+          "positive": {
+            "n": 270,
+            "k": 228,
+            "mean": -0.16296296296296298,
+            "ci": [
+              -0.21111635220125785,
+              -0.11438307634026916
+            ]
+          },
+          "negative": {
+            "n": 389,
+            "k": 300,
+            "mean": 0.07197943444730077,
+            "ci": [
+              0.04314720812182741,
+              0.10309278350515463
+            ]
+          }
+        },
+        "category/style": {
+          "planned": 242,
+          "n": 242,
+          "flips": 45,
+          "image_first": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 134,
+            "tp": 30,
+            "tn": 104,
+            "fp": 12,
+            "fn": 96,
+            "accepted": 42,
+            "histogram": [
+              32,
+              1,
+              167,
+              8,
+              34
+            ],
+            "accuracy": 0.5537190082644629,
+            "recall": 0.23809523809523808,
+            "specificity": 0.896551724137931,
+            "coverage": 1.0,
+            "end_to_end": 0.5537190082644629
+          },
+          "image_last": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 121,
+            "tp": 8,
+            "tn": 113,
+            "fp": 3,
+            "fn": 118,
+            "accepted": 11,
+            "histogram": [
+              21,
+              1,
+              209,
+              4,
+              7
+            ],
+            "accuracy": 0.5,
+            "recall": 0.06349206349206349,
+            "specificity": 0.9741379310344828,
+            "coverage": 1.0,
+            "end_to_end": 0.5
+          },
+          "overall": {
+            "n": 242,
+            "k": 154,
+            "mean": -0.05371900826446281,
+            "ci": [
+              -0.10434957220185087,
+              -0.004166666666666667
+            ]
+          },
+          "positive": {
+            "n": 126,
+            "k": 119,
+            "mean": -0.1746031746031746,
+            "ci": [
+              -0.2558186046511628,
+              -0.096
+            ]
+          },
+          "negative": {
+            "n": 116,
+            "k": 103,
+            "mean": 0.07758620689655173,
+            "ci": [
+              0.0163901106224177,
+              0.14166666666666666
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "planned": 726,
+          "n": 726,
+          "txt": {
+            "first": 175,
+            "second": 635,
+            "joint": 127,
+            "both_wrong": 43,
+            "same": 556,
+            "both_accept": 48,
+            "both_reject": 508,
+            "endpoint_correct": 810,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.174931129476584,
+              "ci": [
+                0.14010714285714285,
+                0.20908067065264085
+              ]
+            },
+            "repaired_expected_count": 151.70676810864796
+          },
+          "img": {
+            "first": 35,
+            "second": 714,
+            "joint": 30,
+            "both_wrong": 7,
+            "same": 689,
+            "both_accept": 5,
+            "both_reject": 684,
+            "endpoint_correct": 749,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.04132231404958678,
+              "ci": [
+                0.025063492696389626,
+                0.05882559194785907
+              ]
+            },
+            "repaired_expected_count": 34.57311395009556
+          },
+          "diff": {
+            "n": 726,
+            "k": 400,
+            "mean": -0.13360881542699724,
+            "ci": [
+              -0.1695418869601834,
+              -0.09887843775746405
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.16788888888888887,
+              "ci": [
+                0.1361798611111111,
+                0.20033715277777772
+              ]
+            },
+            "img": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.043125,
+              "ci": [
+                0.026661458333333332,
+                0.06083333333333333
+              ]
+            },
+            "diff": {
+              "n": 400,
+              "k": 400,
+              "mean": -0.12476388888888888,
+              "ci": [
+                -0.16026979166666666,
+                -0.09079131944444443
+              ]
+            }
+          }
+        },
+        "one_character": {
+          "planned": 21,
+          "n": 21,
+          "txt": {
+            "first": 5,
+            "second": 16,
+            "joint": 2,
+            "both_wrong": 2,
+            "same": 17,
+            "both_accept": 3,
+            "both_reject": 14,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.09523809523809523,
+              "ci": [
+                0.0,
+                0.23809523809523808
+              ]
+            },
+            "repaired_expected_count": 3.8333333333333335
+          },
+          "img": {
+            "first": 0,
+            "second": 21,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 21,
+            "both_accept": 0,
+            "both_reject": 21,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.0
+          },
+          "diff": {
+            "n": 21,
+            "k": 21,
+            "mean": -0.09523809523809523,
+            "ci": [
+              -0.23809523809523808,
+              0.0
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.09523809523809523,
+              "ci": [
+                0.0,
+                0.23809523809523808
+              ]
+            },
+            "img": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "diff": {
+              "n": 21,
+              "k": 21,
+              "mean": -0.09523809523809523,
+              "ci": [
+                -0.23809523809523808,
+                0.0
+              ]
+            }
+          }
+        },
+        "photo": {
+          "planned": 6,
+          "n": 6,
+          "txt": {
+            "first": 3,
+            "second": 4,
+            "joint": 2,
+            "both_wrong": 1,
+            "same": 3,
+            "both_accept": 1,
+            "both_reject": 2,
+            "endpoint_correct": 7,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.3333333333333333,
+              "ci": [
+                0.0,
+                0.6666666666666666
+              ]
+            },
+            "repaired_expected_count": 2.4
+          },
+          "img": {
+            "first": 0,
+            "second": 6,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 6,
+            "both_accept": 0,
+            "both_reject": 6,
+            "endpoint_correct": 6,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.0
+          },
+          "diff": {
+            "n": 6,
+            "k": 6,
+            "mean": -0.3333333333333333,
+            "ci": [
+              -0.6666666666666666,
+              0.0
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.3333333333333333,
+              "ci": [
+                0.0,
+                0.6666666666666666
+              ]
+            },
+            "img": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "diff": {
+              "n": 6,
+              "k": 6,
+              "mean": -0.3333333333333333,
+              "ci": [
+                -0.6666666666666666,
+                0.0
+              ]
+            }
+          }
+        },
+        "frame": {
+          "planned": 193,
+          "n": 193,
+          "txt": {
+            "first": 110,
+            "second": 110,
+            "joint": 105,
+            "both_wrong": 78,
+            "same": 183,
+            "both_accept": 39,
+            "both_reject": 144,
+            "endpoint_correct": 220,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5440414507772021,
+              "ci": [
+                0.4765544041450777,
+                0.6113989637305699
+              ]
+            }
+          },
+          "img": {
+            "first": 99,
+            "second": 102,
+            "joint": 98,
+            "both_wrong": 90,
+            "same": 188,
+            "both_accept": 8,
+            "both_reject": 180,
+            "endpoint_correct": 201,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5077720207253886,
+              "ci": [
+                0.44041450777202074,
+                0.5803108808290155
+              ]
+            }
+          },
+          "diff": {
+            "n": 193,
+            "k": 193,
+            "mean": -0.03626943005181347,
+            "ci": [
+              -0.09844559585492228,
+              0.025906735751295335
+            ]
+          }
+        }
+      },
+      "lists": {
+        "eligible": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 139,
+            "worse": 48,
+            "binary_change": 159,
+            "changed_but_equal": 88,
+            "lost_top": 26,
+            "gained_top": 17,
+            "incomplete": 196,
+            "equal": 131,
+            "all_positive": 61,
+            "improved": 32,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lex": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          },
+          "txt": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8820118225555776,
+            "ci": [
+              0.8586160038519793,
+              0.9053096376265855
+            ]
+          },
+          "img": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8594097102642775,
+            "ci": [
+              0.8343291850326033,
+              0.8833650036676226
+            ]
+          },
+          "diff": {
+            "n": 211,
+            "k": 211,
+            "mean": -0.0226021122913002,
+            "ci": [
+              -0.04483515680594598,
+              -0.00045740275821947547
+            ]
+          },
+          "vs_lex": {
+            "n": 211,
+            "k": 211,
+            "mean": -0.015790308509585738,
+            "ci": [
+              -0.04027855839924783,
+              0.008214295444512559
+            ]
+          }
+        },
+        "mixed": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 98,
+            "worse": 48,
+            "binary_change": 110,
+            "changed_but_equal": 39,
+            "lost_top": 26,
+            "gained_top": 17,
+            "incomplete": 196,
+            "equal": 70,
+            "all_positive": 61,
+            "improved": 32,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lex": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          },
+          "txt": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8340299637281792,
+            "ci": [
+              0.8048820182965378,
+              0.861998999727341
+            ]
+          },
+          "img": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8022363257717503,
+            "ci": [
+              0.772716715876026,
+              0.8325005684082986
+            ]
+          },
+          "diff": {
+            "n": 150,
+            "k": 150,
+            "mean": -0.03179363795642895,
+            "ci": [
+              -0.06425749528867516,
+              -0.0006518233641300483
+            ]
+          },
+          "vs_lex": {
+            "n": 150,
+            "k": 150,
+            "mean": -0.022211700636817273,
+            "ci": [
+              -0.055669496352984724,
+              0.011493759203193905
+            ]
+          }
+        }
+      }
+    },
+    "image_first_minus_text": {
+      "arms": {
+        "txt": "text",
+        "img": "image_first"
+      },
+      "accuracy": {
+        "single": {
+          "planned": 1829,
+          "n": 1829,
+          "flips": 302,
+          "text": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 948,
+            "tp": 41,
+            "tn": 907,
+            "fp": 18,
+            "fn": 863,
+            "accepted": 59,
+            "histogram": [
+              418,
+              7,
+              1345,
+              16,
+              43
+            ],
+            "accuracy": 0.5183160196828869,
+            "recall": 0.04535398230088496,
+            "specificity": 0.9805405405405405,
+            "coverage": 1.0,
+            "end_to_end": 0.5183160196828869
+          },
+          "image_first": {
+            "n": 1829,
+            "planned": 1829,
+            "positive": 904,
+            "negative": 925,
+            "correct": 1050,
+            "tp": 232,
+            "tn": 818,
+            "fp": 107,
+            "fn": 672,
+            "accepted": 339,
+            "histogram": [
+              313,
+              4,
+              1173,
+              57,
+              282
+            ],
+            "accuracy": 0.5740841990158556,
+            "recall": 0.25663716814159293,
+            "specificity": 0.8843243243243243,
+            "coverage": 1.0,
+            "end_to_end": 0.5740841990158556
+          },
+          "overall": {
+            "n": 1829,
+            "k": 721,
+            "mean": 0.055768179332968834,
+            "ci": [
+              0.03933174520534676,
+              0.07347233137716969
+            ]
+          },
+          "positive": {
+            "n": 904,
+            "k": 620,
+            "mean": 0.21128318584070796,
+            "ci": [
+              0.18270814921239562,
+              0.24035387043328085
+            ]
+          },
+          "negative": {
+            "n": 925,
+            "k": 573,
+            "mean": -0.09621621621621622,
+            "ci": [
+              -0.11584699453551912,
+              -0.07765774027879678
+            ]
+          }
+        },
+        "recall": {
+          "planned": 1451,
+          "n": 1451,
+          "flips": 423,
+          "text": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 803,
+            "tp": 129,
+            "tn": 674,
+            "fp": 43,
+            "fn": 605,
+            "accepted": 172,
+            "histogram": [
+              239,
+              9,
+              1031,
+              43,
+              129
+            ],
+            "accuracy": 0.5534114403859407,
+            "recall": 0.17574931880108993,
+            "specificity": 0.9400278940027894,
+            "coverage": 1.0,
+            "end_to_end": 0.5534114403859407
+          },
+          "image_first": {
+            "n": 1451,
+            "planned": 1451,
+            "positive": 734,
+            "negative": 717,
+            "correct": 934,
+            "tp": 376,
+            "tn": 558,
+            "fp": 159,
+            "fn": 358,
+            "accepted": 535,
+            "histogram": [
+              170,
+              4,
+              742,
+              65,
+              470
+            ],
+            "accuracy": 0.6436940041350793,
+            "recall": 0.5122615803814714,
+            "specificity": 0.7782426778242678,
+            "coverage": 1.0,
+            "end_to_end": 0.6436940041350793
+          },
+          "overall": {
+            "n": 1451,
+            "k": 469,
+            "mean": 0.09028256374913853,
+            "ci": [
+              0.05870341782149781,
+              0.12065470347648262
+            ]
+          },
+          "positive": {
+            "n": 734,
+            "k": 325,
+            "mean": 0.33651226158038144,
+            "ci": [
+              0.29040662160696856,
+              0.37950264593371974
+            ]
+          },
+          "negative": {
+            "n": 717,
+            "k": 335,
+            "mean": -0.16178521617852162,
+            "ci": [
+              -0.19516604593420234,
+              -0.13119595243814566
+            ]
+          }
+        },
+        "discovery": {
+          "planned": 193,
+          "n": 193,
+          "flips": 33,
+          "text": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 101,
+            "tp": 7,
+            "tn": 94,
+            "fp": 2,
+            "fn": 90,
+            "accepted": 9,
+            "histogram": [
+              46,
+              1,
+              137,
+              2,
+              7
+            ],
+            "accuracy": 0.5233160621761658,
+            "recall": 0.07216494845360824,
+            "specificity": 0.9791666666666666,
+            "coverage": 1.0,
+            "end_to_end": 0.5233160621761658
+          },
+          "image_first": {
+            "n": 193,
+            "planned": 193,
+            "positive": 97,
+            "negative": 96,
+            "correct": 110,
+            "tp": 28,
+            "tn": 82,
+            "fp": 14,
+            "fn": 69,
+            "accepted": 42,
+            "histogram": [
+              31,
+              0,
+              120,
+              7,
+              35
+            ],
+            "accuracy": 0.5699481865284974,
+            "recall": 0.28865979381443296,
+            "specificity": 0.8541666666666666,
+            "coverage": 1.0,
+            "end_to_end": 0.5699481865284974
+          },
+          "overall": {
+            "n": 193,
+            "k": 193,
+            "mean": 0.046632124352331605,
+            "ci": [
+              -0.010362694300518135,
+              0.10362694300518134
+            ]
+          },
+          "positive": {
+            "n": 97,
+            "k": 97,
+            "mean": 0.21649484536082475,
+            "ci": [
+              0.14432989690721648,
+              0.29896907216494845
+            ]
+          },
+          "negative": {
+            "n": 96,
+            "k": 96,
+            "mean": -0.125,
+            "ci": [
+              -0.19791666666666666,
+              -0.0625
+            ]
+          }
+        },
+        "outside_pilot": {
+          "planned": 1636,
+          "n": 1636,
+          "flips": 269,
+          "text": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 847,
+            "tp": 34,
+            "tn": 813,
+            "fp": 16,
+            "fn": 773,
+            "accepted": 50,
+            "histogram": [
+              372,
+              6,
+              1208,
+              14,
+              36
+            ],
+            "accuracy": 0.5177261613691931,
+            "recall": 0.042131350681536554,
+            "specificity": 0.9806996381182147,
+            "coverage": 1.0,
+            "end_to_end": 0.5177261613691931
+          },
+          "image_first": {
+            "n": 1636,
+            "planned": 1636,
+            "positive": 807,
+            "negative": 829,
+            "correct": 940,
+            "tp": 204,
+            "tn": 736,
+            "fp": 93,
+            "fn": 603,
+            "accepted": 297,
+            "histogram": [
+              282,
+              4,
+              1053,
+              50,
+              247
+            ],
+            "accuracy": 0.5745721271393643,
+            "recall": 0.2527881040892193,
+            "specificity": 0.887816646562123,
+            "coverage": 1.0,
+            "end_to_end": 0.5745721271393643
+          },
+          "overall": {
+            "n": 1636,
+            "k": 688,
+            "mean": 0.05684596577017115,
+            "ci": [
+              0.04034686128165138,
+              0.07470939122198675
+            ]
+          },
+          "positive": {
+            "n": 807,
+            "k": 566,
+            "mean": 0.21065675340768278,
+            "ci": [
+              0.17825443416655193,
+              0.2425366072209109
+            ]
+          },
+          "negative": {
+            "n": 829,
+            "k": 530,
+            "mean": -0.09288299155609167,
+            "ci": [
+              -0.11366526516232889,
+              -0.07176830012732041
+            ]
+          }
+        },
+        "outside_pilot_products": {
+          "planned": 1258,
+          "n": 1258,
+          "flips": 208,
+          "text": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 649,
+            "tp": 27,
+            "tn": 622,
+            "fp": 15,
+            "fn": 594,
+            "accepted": 42,
+            "histogram": [
+              283,
+              6,
+              927,
+              10,
+              32
+            ],
+            "accuracy": 0.5158982511923689,
+            "recall": 0.043478260869565216,
+            "specificity": 0.9764521193092621,
+            "coverage": 1.0,
+            "end_to_end": 0.5158982511923689
+          },
+          "image_first": {
+            "n": 1258,
+            "planned": 1258,
+            "positive": 621,
+            "negative": 637,
+            "correct": 721,
+            "tp": 157,
+            "tn": 564,
+            "fp": 73,
+            "fn": 464,
+            "accepted": 230,
+            "histogram": [
+              209,
+              3,
+              816,
+              37,
+              193
+            ],
+            "accuracy": 0.5731319554848967,
+            "recall": 0.2528180354267311,
+            "specificity": 0.8854003139717426,
+            "coverage": 1.0,
+            "end_to_end": 0.5731319554848967
+          },
+          "overall": {
+            "n": 1258,
+            "k": 528,
+            "mean": 0.057233704292527825,
+            "ci": [
+              0.03627700687144396,
+              0.07857579729139359
+            ]
+          },
+          "positive": {
+            "n": 621,
+            "k": 442,
+            "mean": 0.20933977455716588,
+            "ci": [
+              0.1729200652528548,
+              0.24811588014250155
+            ]
+          },
+          "negative": {
+            "n": 637,
+            "k": 405,
+            "mean": -0.09105180533751962,
+            "ci": [
+              -0.11498142332857682,
+              -0.06676759834368531
+            ]
+          }
+        },
+        "category/attribute": {
+          "planned": 490,
+          "n": 490,
+          "flips": 75,
+          "text": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 231,
+            "tp": 15,
+            "tn": 216,
+            "fp": 9,
+            "fn": 250,
+            "accepted": 24,
+            "histogram": [
+              116,
+              2,
+              348,
+              8,
+              16
+            ],
+            "accuracy": 0.4714285714285714,
+            "recall": 0.05660377358490566,
+            "specificity": 0.96,
+            "coverage": 1.0,
+            "end_to_end": 0.4714285714285714
+          },
+          "image_first": {
+            "n": 490,
+            "planned": 490,
+            "positive": 265,
+            "negative": 225,
+            "correct": 264,
+            "tp": 66,
+            "tn": 198,
+            "fp": 27,
+            "fn": 199,
+            "accepted": 93,
+            "histogram": [
+              79,
+              1,
+              317,
+              13,
+              80
+            ],
+            "accuracy": 0.5387755102040817,
+            "recall": 0.2490566037735849,
+            "specificity": 0.88,
+            "coverage": 1.0,
+            "end_to_end": 0.5387755102040817
+          },
+          "overall": {
+            "n": 490,
+            "k": 291,
+            "mean": 0.0673469387755102,
+            "ci": [
+              0.03613948393998828,
+              0.09980142566191444
+            ]
+          },
+          "positive": {
+            "n": 265,
+            "k": 236,
+            "mean": 0.19245283018867926,
+            "ci": [
+              0.1417624521072797,
+              0.2471711321366462
+            ]
+          },
+          "negative": {
+            "n": 225,
+            "k": 206,
+            "mean": -0.08,
+            "ci": [
+              -0.12,
+              -0.04328537841468878
+            ]
+          }
+        },
+        "category/entity": {
+          "planned": 181,
+          "n": 181,
+          "flips": 41,
+          "text": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 88,
+            "tp": 4,
+            "tn": 84,
+            "fp": 2,
+            "fn": 91,
+            "accepted": 6,
+            "histogram": [
+              46,
+              1,
+              128,
+              1,
+              5
+            ],
+            "accuracy": 0.4861878453038674,
+            "recall": 0.042105263157894736,
+            "specificity": 0.9767441860465116,
+            "coverage": 1.0,
+            "end_to_end": 0.4861878453038674
+          },
+          "image_first": {
+            "n": 181,
+            "planned": 181,
+            "positive": 95,
+            "negative": 86,
+            "correct": 97,
+            "tp": 27,
+            "tn": 70,
+            "fp": 16,
+            "fn": 68,
+            "accepted": 43,
+            "histogram": [
+              44,
+              0,
+              94,
+              10,
+              33
+            ],
+            "accuracy": 0.5359116022099447,
+            "recall": 0.28421052631578947,
+            "specificity": 0.813953488372093,
+            "coverage": 1.0,
+            "end_to_end": 0.5359116022099447
+          },
+          "overall": {
+            "n": 181,
+            "k": 118,
+            "mean": 0.049723756906077346,
+            "ci": [
+              -0.010583417764268828,
+              0.11112588652482261
+            ]
+          },
+          "positive": {
+            "n": 95,
+            "k": 90,
+            "mean": 0.24210526315789474,
+            "ci": [
+              0.15789473684210525,
+              0.32978723404255317
+            ]
+          },
+          "negative": {
+            "n": 86,
+            "k": 82,
+            "mean": -0.16279069767441862,
+            "ci": [
+              -0.25609756097560976,
+              -0.07056771545827645
+            ]
+          }
+        },
+        "category/fit": {
+          "planned": 257,
+          "n": 257,
+          "flips": 64,
+          "text": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 116,
+            "tp": 10,
+            "tn": 106,
+            "fp": 3,
+            "fn": 138,
+            "accepted": 13,
+            "histogram": [
+              79,
+              1,
+              164,
+              2,
+              11
+            ],
+            "accuracy": 0.45136186770428016,
+            "recall": 0.06756756756756757,
+            "specificity": 0.9724770642201835,
+            "coverage": 1.0,
+            "end_to_end": 0.45136186770428016
+          },
+          "image_first": {
+            "n": 257,
+            "planned": 257,
+            "positive": 148,
+            "negative": 109,
+            "correct": 148,
+            "tp": 56,
+            "tn": 92,
+            "fp": 17,
+            "fn": 92,
+            "accepted": 73,
+            "histogram": [
+              43,
+              0,
+              141,
+              12,
+              61
+            ],
+            "accuracy": 0.5758754863813229,
+            "recall": 0.3783783783783784,
+            "specificity": 0.8440366972477065,
+            "coverage": 1.0,
+            "end_to_end": 0.5758754863813229
+          },
+          "overall": {
+            "n": 257,
+            "k": 151,
+            "mean": 0.1245136186770428,
+            "ci": [
+              0.07171314741035857,
+              0.1796896945224719
+            ]
+          },
+          "positive": {
+            "n": 148,
+            "k": 127,
+            "mean": 0.3108108108108108,
+            "ci": [
+              0.2323792090290085,
+              0.39624983273116543
+            ]
+          },
+          "negative": {
+            "n": 109,
+            "k": 91,
+            "mean": -0.12844036697247707,
+            "ci": [
+              -0.19444444444444445,
+              -0.0660377358490566
+            ]
+          }
+        },
+        "category/structure": {
+          "planned": 659,
+          "n": 659,
+          "flips": 82,
+          "text": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 393,
+            "tp": 6,
+            "tn": 387,
+            "fp": 2,
+            "fn": 264,
+            "accepted": 8,
+            "histogram": [
+              144,
+              1,
+              506,
+              1,
+              7
+            ],
+            "accuracy": 0.5963581183611533,
+            "recall": 0.022222222222222223,
+            "specificity": 0.9948586118251928,
+            "coverage": 1.0,
+            "end_to_end": 0.5963581183611533
+          },
+          "image_first": {
+            "n": 659,
+            "planned": 659,
+            "positive": 270,
+            "negative": 389,
+            "correct": 407,
+            "tp": 53,
+            "tn": 354,
+            "fp": 35,
+            "fn": 217,
+            "accepted": 88,
+            "histogram": [
+              115,
+              2,
+              454,
+              14,
+              74
+            ],
+            "accuracy": 0.6176024279210925,
+            "recall": 0.1962962962962963,
+            "specificity": 0.910025706940874,
+            "coverage": 1.0,
+            "end_to_end": 0.6176024279210925
+          },
+          "overall": {
+            "n": 659,
+            "k": 368,
+            "mean": 0.021244309559939303,
+            "ci": [
+              0.0,
+              0.04560231282535019
+            ]
+          },
+          "positive": {
+            "n": 270,
+            "k": 228,
+            "mean": 0.17407407407407408,
+            "ci": [
+              0.12780938833570413,
+              0.22420267106883346
+            ]
+          },
+          "negative": {
+            "n": 389,
+            "k": 300,
+            "mean": -0.08483290488431877,
+            "ci": [
+              -0.11341511157510113,
+              -0.0578920920391431
+            ]
+          }
+        },
+        "category/style": {
+          "planned": 242,
+          "n": 242,
+          "flips": 40,
+          "text": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 120,
+            "tp": 6,
+            "tn": 114,
+            "fp": 2,
+            "fn": 120,
+            "accepted": 8,
+            "histogram": [
+              33,
+              2,
+              199,
+              4,
+              4
+            ],
+            "accuracy": 0.49586776859504134,
+            "recall": 0.047619047619047616,
+            "specificity": 0.9827586206896551,
+            "coverage": 1.0,
+            "end_to_end": 0.49586776859504134
+          },
+          "image_first": {
+            "n": 242,
+            "planned": 242,
+            "positive": 126,
+            "negative": 116,
+            "correct": 134,
+            "tp": 30,
+            "tn": 104,
+            "fp": 12,
+            "fn": 96,
+            "accepted": 42,
+            "histogram": [
+              32,
+              1,
+              167,
+              8,
+              34
+            ],
+            "accuracy": 0.5537190082644629,
+            "recall": 0.23809523809523808,
+            "specificity": 0.896551724137931,
+            "coverage": 1.0,
+            "end_to_end": 0.5537190082644629
+          },
+          "overall": {
+            "n": 242,
+            "k": 154,
+            "mean": 0.05785123966942149,
+            "ci": [
+              0.016877637130801686,
+              0.10121457489878542
+            ]
+          },
+          "positive": {
+            "n": 126,
+            "k": 119,
+            "mean": 0.19047619047619047,
+            "ci": [
+              0.11379819040125885,
+              0.27419354838709675
+            ]
+          },
+          "negative": {
+            "n": 116,
+            "k": 103,
+            "mean": -0.08620689655172414,
+            "ci": [
+              -0.14169642857142856,
+              -0.034782608695652174
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "planned": 726,
+          "n": 726,
+          "txt": {
+            "first": 23,
+            "second": 715,
+            "joint": 18,
+            "both_wrong": 6,
+            "same": 702,
+            "both_accept": 5,
+            "both_reject": 697,
+            "endpoint_correct": 738,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.024793388429752067,
+              "ci": [
+                0.011781599237633198,
+                0.039674403592425564
+              ]
+            },
+            "repaired_expected_count": 22.442032792825437
+          },
+          "img": {
+            "first": 175,
+            "second": 635,
+            "joint": 127,
+            "both_wrong": 43,
+            "same": 556,
+            "both_accept": 48,
+            "both_reject": 508,
+            "endpoint_correct": 810,
+            "interval": {
+              "n": 726,
+              "k": 400,
+              "mean": 0.174931129476584,
+              "ci": [
+                0.14010714285714285,
+                0.20908067065264085
+              ]
+            },
+            "repaired_expected_count": 151.70676810864796
+          },
+          "diff": {
+            "n": 726,
+            "k": 400,
+            "mean": 0.15013774104683195,
+            "ci": [
+              0.11674626245847176,
+              0.18503913287456802
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.02583333333333333,
+              "ci": [
+                0.013322916666666667,
+                0.04125
+              ]
+            },
+            "img": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.16788888888888887,
+              "ci": [
+                0.1361798611111111,
+                0.20033715277777772
+              ]
+            },
+            "diff": {
+              "n": 400,
+              "k": 400,
+              "mean": 0.14205555555555555,
+              "ci": [
+                0.11133090277777778,
+                0.17410069444444443
+              ]
+            }
+          }
+        },
+        "one_character": {
+          "planned": 21,
+          "n": 21,
+          "txt": {
+            "first": 2,
+            "second": 19,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 21,
+            "both_accept": 2,
+            "both_reject": 19,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 1.6666666666666667
+          },
+          "img": {
+            "first": 5,
+            "second": 16,
+            "joint": 2,
+            "both_wrong": 2,
+            "same": 17,
+            "both_accept": 3,
+            "both_reject": 14,
+            "endpoint_correct": 21,
+            "interval": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.09523809523809523,
+              "ci": [
+                0.0,
+                0.23809523809523808
+              ]
+            },
+            "repaired_expected_count": 3.8333333333333335
+          },
+          "diff": {
+            "n": 21,
+            "k": 21,
+            "mean": 0.09523809523809523,
+            "ci": [
+              0.0,
+              0.23809523809523808
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "img": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.09523809523809523,
+              "ci": [
+                0.0,
+                0.23809523809523808
+              ]
+            },
+            "diff": {
+              "n": 21,
+              "k": 21,
+              "mean": 0.09523809523809523,
+              "ci": [
+                0.0,
+                0.23809523809523808
+              ]
+            }
+          }
+        },
+        "photo": {
+          "planned": 6,
+          "n": 6,
+          "txt": {
+            "first": 1,
+            "second": 5,
+            "joint": 0,
+            "both_wrong": 0,
+            "same": 6,
+            "both_accept": 1,
+            "both_reject": 5,
+            "endpoint_correct": 6,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "repaired_expected_count": 0.8
+          },
+          "img": {
+            "first": 3,
+            "second": 4,
+            "joint": 2,
+            "both_wrong": 1,
+            "same": 3,
+            "both_accept": 1,
+            "both_reject": 2,
+            "endpoint_correct": 7,
+            "interval": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.3333333333333333,
+              "ci": [
+                0.0,
+                0.6666666666666666
+              ]
+            },
+            "repaired_expected_count": 2.4
+          },
+          "diff": {
+            "n": 6,
+            "k": 6,
+            "mean": 0.3333333333333333,
+            "ci": [
+              0.0,
+              0.6666666666666666
+            ]
+          },
+          "product_macro": {
+            "txt": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "img": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.3333333333333333,
+              "ci": [
+                0.0,
+                0.6666666666666666
+              ]
+            },
+            "diff": {
+              "n": 6,
+              "k": 6,
+              "mean": 0.3333333333333333,
+              "ci": [
+                0.0,
+                0.6666666666666666
+              ]
+            }
+          }
+        },
+        "frame": {
+          "planned": 193,
+          "n": 193,
+          "txt": {
+            "first": 101,
+            "second": 100,
+            "joint": 99,
+            "both_wrong": 91,
+            "same": 190,
+            "both_accept": 7,
+            "both_reject": 183,
+            "endpoint_correct": 201,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5129533678756477,
+              "ci": [
+                0.44559585492227977,
+                0.5803108808290155
+              ]
+            }
+          },
+          "img": {
+            "first": 110,
+            "second": 110,
+            "joint": 105,
+            "both_wrong": 78,
+            "same": 183,
+            "both_accept": 39,
+            "both_reject": 144,
+            "endpoint_correct": 220,
+            "interval": {
+              "n": 193,
+              "k": 193,
+              "mean": 0.5440414507772021,
+              "ci": [
+                0.4765544041450777,
+                0.6113989637305699
+              ]
+            }
+          },
+          "diff": {
+            "n": 193,
+            "k": 193,
+            "mean": 0.031088082901554404,
+            "ci": [
+              -0.031088082901554404,
+              0.09326424870466321
+            ]
+          }
+        }
+      },
+      "lists": {
+        "eligible": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 137,
+            "improved": 47,
+            "binary_change": 160,
+            "changed_but_equal": 93,
+            "lost_top": 15,
+            "gained_top": 19,
+            "incomplete": 196,
+            "equal": 132,
+            "all_positive": 61,
+            "worse": 32,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lex": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          },
+          "txt": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8677198875397613,
+            "ci": [
+              0.8439190947226379,
+              0.8916635907411211
+            ]
+          },
+          "img": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8820118225555776,
+            "ci": [
+              0.8586160038519793,
+              0.9053096376265855
+            ]
+          },
+          "diff": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.014291935015816274,
+            "ci": [
+              -0.004766436795647531,
+              0.033480571115564926
+            ]
+          },
+          "vs_lex": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.006811803781714463,
+            "ci": [
+              -0.014174024068329679,
+              0.02807264870776036
+            ]
+          }
+        },
+        "mixed": {
+          "counts": {
+            "eligible": 211,
+            "mixed": 150,
+            "new_order": 96,
+            "improved": 47,
+            "binary_change": 108,
+            "changed_but_equal": 41,
+            "lost_top": 15,
+            "gained_top": 19,
+            "incomplete": 196,
+            "equal": 71,
+            "all_positive": 61,
+            "worse": 32,
+            "all_negative": 62
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lex": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          },
+          "txt": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8139259751392643,
+            "ci": [
+              0.7844089777445197,
+              0.8426566380898572
+            ]
+          },
+          "img": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8340299637281792,
+            "ci": [
+              0.8048820182965378,
+              0.861998999727341
+            ]
+          },
+          "diff": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.020103988588914892,
+            "ci": [
+              -0.008225374914548294,
+              0.04689577860509915
+            ]
+          },
+          "vs_lex": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.00958193731961168,
+            "ci": [
+              -0.020444931864537337,
+              0.038792811954769794
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ranking": {
+    "text": {
+      "lists": {
+        "eligible": {
+          "queries": 211,
+          "ndcg": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8677198875397613,
+            "ci": [
+              0.8439190947226379,
+              0.8916635907411211
+            ]
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lexical": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          }
+        },
+        "mixed": {
+          "queries": 150,
+          "ndcg": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8139259751392643,
+            "ci": [
+              0.7844089777445197,
+              0.8426566380898572
+            ]
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lexical": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "eligible": 726,
+          "planned": 726,
+          "first": 23,
+          "second": 715,
+          "joint": 18,
+          "both_wrong": 6,
+          "same": 702,
+          "both_accept": 5,
+          "both_reject": 697,
+          "endpoint_correct": 738,
+          "interval": {
+            "n": 726,
+            "k": 400,
+            "mean": 0.024793388429752067,
+            "ci": [
+              0.011781599237633198,
+              0.039674403592425564
+            ]
+          },
+          "repaired_expected_count": 22.442032792825437
+        },
+        "one_character": {
+          "eligible": 21,
+          "planned": 21,
+          "first": 2,
+          "second": 19,
+          "joint": 0,
+          "both_wrong": 0,
+          "same": 21,
+          "both_accept": 2,
+          "both_reject": 19,
+          "endpoint_correct": 21,
+          "interval": {
+            "n": 21,
+            "k": 21,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "repaired_expected_count": 1.6666666666666667
+        },
+        "photo": {
+          "eligible": 6,
+          "planned": 6,
+          "first": 1,
+          "second": 5,
+          "joint": 0,
+          "both_wrong": 0,
+          "same": 6,
+          "both_accept": 1,
+          "both_reject": 5,
+          "endpoint_correct": 6,
+          "interval": {
+            "n": 6,
+            "k": 6,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "repaired_expected_count": 0.8
+        },
+        "frame": {
+          "eligible": 193,
+          "planned": 193,
+          "first": 101,
+          "second": 100,
+          "joint": 99,
+          "both_wrong": 91,
+          "same": 190,
+          "both_accept": 7,
+          "both_reject": 183,
+          "endpoint_correct": 201,
+          "interval": {
+            "n": 193,
+            "k": 193,
+            "mean": 0.5129533678756477,
+            "ci": [
+              0.44559585492227977,
+              0.5803108808290155
+            ]
+          }
+        }
+      }
+    },
+    "image_last": {
+      "lists": {
+        "eligible": {
+          "queries": 211,
+          "ndcg": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8594097102642775,
+            "ci": [
+              0.8343291850326033,
+              0.8833650036676226
+            ]
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lexical": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          }
+        },
+        "mixed": {
+          "queries": 150,
+          "ndcg": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8022363257717503,
+            "ci": [
+              0.772716715876026,
+              0.8325005684082986
+            ]
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lexical": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "eligible": 726,
+          "planned": 726,
+          "first": 35,
+          "second": 714,
+          "joint": 30,
+          "both_wrong": 7,
+          "same": 689,
+          "both_accept": 5,
+          "both_reject": 684,
+          "endpoint_correct": 749,
+          "interval": {
+            "n": 726,
+            "k": 400,
+            "mean": 0.04132231404958678,
+            "ci": [
+              0.025063492696389626,
+              0.05882559194785907
+            ]
+          },
+          "repaired_expected_count": 34.57311395009556
+        },
+        "one_character": {
+          "eligible": 21,
+          "planned": 21,
+          "first": 0,
+          "second": 21,
+          "joint": 0,
+          "both_wrong": 0,
+          "same": 21,
+          "both_accept": 0,
+          "both_reject": 21,
+          "endpoint_correct": 21,
+          "interval": {
+            "n": 21,
+            "k": 21,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "repaired_expected_count": 0.0
+        },
+        "photo": {
+          "eligible": 6,
+          "planned": 6,
+          "first": 0,
+          "second": 6,
+          "joint": 0,
+          "both_wrong": 0,
+          "same": 6,
+          "both_accept": 0,
+          "both_reject": 6,
+          "endpoint_correct": 6,
+          "interval": {
+            "n": 6,
+            "k": 6,
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "repaired_expected_count": 0.0
+        },
+        "frame": {
+          "eligible": 193,
+          "planned": 193,
+          "first": 99,
+          "second": 102,
+          "joint": 98,
+          "both_wrong": 90,
+          "same": 188,
+          "both_accept": 8,
+          "both_reject": 180,
+          "endpoint_correct": 201,
+          "interval": {
+            "n": 193,
+            "k": 193,
+            "mean": 0.5077720207253886,
+            "ci": [
+              0.44041450777202074,
+              0.5803108808290155
+            ]
+          }
+        }
+      }
+    },
+    "image_first": {
+      "lists": {
+        "eligible": {
+          "queries": 211,
+          "ndcg": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8820118225555776,
+            "ci": [
+              0.8586160038519793,
+              0.9053096376265855
+            ]
+          },
+          "original": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8575332030075626,
+            "ci": [
+              0.8338153517628463,
+              0.8822529646756121
+            ]
+          },
+          "lexical": {
+            "n": 211,
+            "k": 211,
+            "mean": 0.8752000187738631,
+            "ci": [
+              0.852331755144227,
+              0.8986928105448353
+            ]
+          }
+        },
+        "mixed": {
+          "queries": 150,
+          "ndcg": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8340299637281792,
+            "ci": [
+              0.8048820182965378,
+              0.861998999727341
+            ]
+          },
+          "original": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.7995967055639713,
+            "ci": [
+              0.7708190012844514,
+              0.8306906252922832
+            ]
+          },
+          "lexical": {
+            "n": 150,
+            "k": 150,
+            "mean": 0.8244480264085676,
+            "ci": [
+              0.7939438102042513,
+              0.8540812547303097
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "request": {
+          "eligible": 726,
+          "planned": 726,
+          "first": 175,
+          "second": 635,
+          "joint": 127,
+          "both_wrong": 43,
+          "same": 556,
+          "both_accept": 48,
+          "both_reject": 508,
+          "endpoint_correct": 810,
+          "interval": {
+            "n": 726,
+            "k": 400,
+            "mean": 0.174931129476584,
+            "ci": [
+              0.14010714285714285,
+              0.20908067065264085
+            ]
+          },
+          "repaired_expected_count": 151.70676810864796
+        },
+        "one_character": {
+          "eligible": 21,
+          "planned": 21,
+          "first": 5,
+          "second": 16,
+          "joint": 2,
+          "both_wrong": 2,
+          "same": 17,
+          "both_accept": 3,
+          "both_reject": 14,
+          "endpoint_correct": 21,
+          "interval": {
+            "n": 21,
+            "k": 21,
+            "mean": 0.09523809523809523,
+            "ci": [
+              0.0,
+              0.23809523809523808
+            ]
+          },
+          "repaired_expected_count": 3.8333333333333335
+        },
+        "photo": {
+          "eligible": 6,
+          "planned": 6,
+          "first": 3,
+          "second": 4,
+          "joint": 2,
+          "both_wrong": 1,
+          "same": 3,
+          "both_accept": 1,
+          "both_reject": 2,
+          "endpoint_correct": 7,
+          "interval": {
+            "n": 6,
+            "k": 6,
+            "mean": 0.3333333333333333,
+            "ci": [
+              0.0,
+              0.6666666666666666
+            ]
+          },
+          "repaired_expected_count": 2.4
+        },
+        "frame": {
+          "eligible": 193,
+          "planned": 193,
+          "first": 110,
+          "second": 110,
+          "joint": 105,
+          "both_wrong": 78,
+          "same": 183,
+          "both_accept": 39,
+          "both_reject": 144,
+          "endpoint_correct": 220,
+          "interval": {
+            "n": 193,
+            "k": 193,
+            "mean": 0.5440414507772021,
+            "ci": [
+              0.4765544041450777,
+              0.6113989637305699
+            ]
+          }
+        }
+      }
+    }
+  }
+}
