@@ -1,0 +1,1142 @@
+{
+  "internvl-full": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 6,
+        "left": 22,
+        "pairs": 720,
+        "right": 22
+      },
+      "best_below": {
+        "diff": 2,
+        "dropped": 0,
+        "edits": 5,
+        "left": 22,
+        "pairs": 722,
+        "right": 24
+      },
+      "budgets": {
+        "1": {
+          "diff": 10,
+          "dropped": 0,
+          "edits": 1,
+          "left": 20,
+          "pairs": 726,
+          "right": 30
+        },
+        "10": {
+          "diff": -4,
+          "dropped": 0,
+          "edits": 10,
+          "left": 24,
+          "pairs": 722,
+          "right": 20
+        },
+        "100": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "150": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "200": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "25": {
+          "diff": -19,
+          "dropped": 0,
+          "edits": 25,
+          "left": 28,
+          "pairs": 712,
+          "right": 9
+        },
+        "5": {
+          "diff": 2,
+          "dropped": 0,
+          "edits": 5,
+          "left": 22,
+          "pairs": 722,
+          "right": 24
+        },
+        "50": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 50,
+          "left": 28,
+          "pairs": 733,
+          "right": 5
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 6,
+      "original": {
+        "diff": 12,
+        "dropped": 0,
+        "edits": 0,
+        "left": 18,
+        "pairs": 726,
+        "right": 30
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 6,
+        "left": 22,
+        "pairs": 720,
+        "right": 22
+      },
+      "best_below": {
+        "diff": 2,
+        "dropped": 0,
+        "edits": 5,
+        "left": 22,
+        "pairs": 722,
+        "right": 24
+      },
+      "budgets": {
+        "1": {
+          "diff": 10,
+          "dropped": 0,
+          "edits": 1,
+          "left": 20,
+          "pairs": 726,
+          "right": 30
+        },
+        "10": {
+          "diff": -4,
+          "dropped": 0,
+          "edits": 10,
+          "left": 24,
+          "pairs": 722,
+          "right": 20
+        },
+        "100": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "150": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "200": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 93,
+          "left": 28,
+          "pairs": 776,
+          "right": 5
+        },
+        "25": {
+          "diff": -19,
+          "dropped": 0,
+          "edits": 25,
+          "left": 28,
+          "pairs": 712,
+          "right": 9
+        },
+        "5": {
+          "diff": 2,
+          "dropped": 0,
+          "edits": 5,
+          "left": 22,
+          "pairs": 722,
+          "right": 24
+        },
+        "50": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 50,
+          "left": 28,
+          "pairs": 733,
+          "right": 5
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 6,
+      "original": {
+        "diff": 12,
+        "dropped": 0,
+        "edits": 0,
+        "left": 18,
+        "pairs": 726,
+        "right": 30
+      }
+    }
+  },
+  "internvl-short": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 101,
+        "left": 210,
+        "pairs": 675,
+        "right": 210
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 100,
+        "left": 210,
+        "pairs": 675,
+        "right": 211
+      },
+      "budgets": {
+        "1": {
+          "diff": 182,
+          "dropped": 0,
+          "edits": 1,
+          "left": 140,
+          "pairs": 727,
+          "right": 322
+        },
+        "10": {
+          "diff": 155,
+          "dropped": 0,
+          "edits": 10,
+          "left": 152,
+          "pairs": 723,
+          "right": 307
+        },
+        "100": {
+          "diff": 1,
+          "dropped": 0,
+          "edits": 100,
+          "left": 210,
+          "pairs": 675,
+          "right": 211
+        },
+        "150": {
+          "diff": -49,
+          "dropped": 0,
+          "edits": 150,
+          "left": 238,
+          "pairs": 672,
+          "right": 189
+        },
+        "200": {
+          "diff": -99,
+          "dropped": 0,
+          "edits": 200,
+          "left": 239,
+          "pairs": 622,
+          "right": 140
+        },
+        "25": {
+          "diff": 122,
+          "dropped": 0,
+          "edits": 25,
+          "left": 169,
+          "pairs": 723,
+          "right": 291
+        },
+        "5": {
+          "diff": 170,
+          "dropped": 0,
+          "edits": 5,
+          "left": 147,
+          "pairs": 728,
+          "right": 317
+        },
+        "50": {
+          "diff": 72,
+          "dropped": 0,
+          "edits": 50,
+          "left": 183,
+          "pairs": 707,
+          "right": 255
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 101,
+      "original": {
+        "diff": 185,
+        "dropped": 0,
+        "edits": 0,
+        "left": 138,
+        "pairs": 726,
+        "right": 323
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 101,
+        "left": 210,
+        "pairs": 675,
+        "right": 210
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 100,
+        "left": 210,
+        "pairs": 675,
+        "right": 211
+      },
+      "budgets": {
+        "1": {
+          "diff": 182,
+          "dropped": 0,
+          "edits": 1,
+          "left": 140,
+          "pairs": 727,
+          "right": 322
+        },
+        "10": {
+          "diff": 155,
+          "dropped": 0,
+          "edits": 10,
+          "left": 152,
+          "pairs": 723,
+          "right": 307
+        },
+        "100": {
+          "diff": 1,
+          "dropped": 0,
+          "edits": 100,
+          "left": 210,
+          "pairs": 675,
+          "right": 211
+        },
+        "150": {
+          "diff": -49,
+          "dropped": 0,
+          "edits": 150,
+          "left": 238,
+          "pairs": 672,
+          "right": 189
+        },
+        "200": {
+          "diff": -99,
+          "dropped": 0,
+          "edits": 200,
+          "left": 239,
+          "pairs": 622,
+          "right": 140
+        },
+        "25": {
+          "diff": 122,
+          "dropped": 0,
+          "edits": 25,
+          "left": 169,
+          "pairs": 723,
+          "right": 291
+        },
+        "5": {
+          "diff": 170,
+          "dropped": 0,
+          "edits": 5,
+          "left": 147,
+          "pairs": 728,
+          "right": 317
+        },
+        "50": {
+          "diff": 72,
+          "dropped": 0,
+          "edits": 50,
+          "left": 183,
+          "pairs": 707,
+          "right": 255
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 101,
+      "original": {
+        "diff": 185,
+        "dropped": 0,
+        "edits": 0,
+        "left": 138,
+        "pairs": 726,
+        "right": 323
+      }
+    }
+  },
+  "qwen-full": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 6,
+        "left": 57,
+        "pairs": 710,
+        "right": 57
+      },
+      "best_below": {
+        "diff": 2,
+        "dropped": 0,
+        "edits": 5,
+        "left": 57,
+        "pairs": 711,
+        "right": 59
+      },
+      "budgets": {
+        "1": {
+          "diff": 10,
+          "dropped": 0,
+          "edits": 1,
+          "left": 52,
+          "pairs": 711,
+          "right": 62
+        },
+        "10": {
+          "diff": -8,
+          "dropped": 0,
+          "edits": 10,
+          "left": 58,
+          "pairs": 705,
+          "right": 50
+        },
+        "100": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 100,
+          "left": 105,
+          "pairs": 704,
+          "right": 29
+        },
+        "150": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 150,
+          "left": 105,
+          "pairs": 754,
+          "right": 29
+        },
+        "200": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 159,
+          "left": 105,
+          "pairs": 763,
+          "right": 29
+        },
+        "25": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 25,
+          "left": 71,
+          "pairs": 710,
+          "right": 48
+        },
+        "5": {
+          "diff": 2,
+          "dropped": 0,
+          "edits": 5,
+          "left": 57,
+          "pairs": 711,
+          "right": 59
+        },
+        "50": {
+          "diff": -48,
+          "dropped": 0,
+          "edits": 50,
+          "left": 93,
+          "pairs": 707,
+          "right": 45
+        }
+      },
+      "eligible_rows": 1814,
+      "minimum": 6,
+      "original": {
+        "diff": 12,
+        "dropped": 0,
+        "edits": 0,
+        "left": 51,
+        "pairs": 711,
+        "right": 63
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 6,
+        "left": 57,
+        "pairs": 710,
+        "right": 57
+      },
+      "best_below": {
+        "diff": 2,
+        "dropped": 0,
+        "edits": 5,
+        "left": 57,
+        "pairs": 711,
+        "right": 59
+      },
+      "budgets": {
+        "1": {
+          "diff": 10,
+          "dropped": 0,
+          "edits": 1,
+          "left": 52,
+          "pairs": 711,
+          "right": 62
+        },
+        "10": {
+          "diff": -8,
+          "dropped": 0,
+          "edits": 10,
+          "left": 58,
+          "pairs": 705,
+          "right": 50
+        },
+        "100": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 100,
+          "left": 105,
+          "pairs": 704,
+          "right": 29
+        },
+        "150": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 150,
+          "left": 105,
+          "pairs": 754,
+          "right": 29
+        },
+        "200": {
+          "diff": -76,
+          "dropped": 0,
+          "edits": 159,
+          "left": 105,
+          "pairs": 763,
+          "right": 29
+        },
+        "25": {
+          "diff": -23,
+          "dropped": 0,
+          "edits": 25,
+          "left": 71,
+          "pairs": 710,
+          "right": 48
+        },
+        "5": {
+          "diff": 2,
+          "dropped": 0,
+          "edits": 5,
+          "left": 57,
+          "pairs": 711,
+          "right": 59
+        },
+        "50": {
+          "diff": -48,
+          "dropped": 0,
+          "edits": 50,
+          "left": 93,
+          "pairs": 707,
+          "right": 45
+        }
+      },
+      "eligible_rows": 1814,
+      "minimum": 6,
+      "original": {
+        "diff": 12,
+        "dropped": 0,
+        "edits": 0,
+        "left": 51,
+        "pairs": 711,
+        "right": 63
+      }
+    }
+  },
+  "qwen-short": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 90,
+        "left": 111,
+        "pairs": 644,
+        "right": 111
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 89,
+        "left": 111,
+        "pairs": 645,
+        "right": 112
+      },
+      "budgets": {
+        "1": {
+          "diff": 132,
+          "dropped": 0,
+          "edits": 1,
+          "left": 78,
+          "pairs": 709,
+          "right": 210
+        },
+        "10": {
+          "diff": 109,
+          "dropped": 0,
+          "edits": 10,
+          "left": 84,
+          "pairs": 701,
+          "right": 193
+        },
+        "100": {
+          "diff": -10,
+          "dropped": 0,
+          "edits": 100,
+          "left": 111,
+          "pairs": 634,
+          "right": 101
+        },
+        "150": {
+          "diff": -60,
+          "dropped": 0,
+          "edits": 150,
+          "left": 113,
+          "pairs": 584,
+          "right": 53
+        },
+        "200": {
+          "diff": -83,
+          "dropped": 0,
+          "edits": 200,
+          "left": 126,
+          "pairs": 610,
+          "right": 43
+        },
+        "25": {
+          "diff": 79,
+          "dropped": 0,
+          "edits": 25,
+          "left": 87,
+          "pairs": 682,
+          "right": 166
+        },
+        "5": {
+          "diff": 120,
+          "dropped": 0,
+          "edits": 5,
+          "left": 80,
+          "pairs": 703,
+          "right": 200
+        },
+        "50": {
+          "diff": 40,
+          "dropped": 0,
+          "edits": 50,
+          "left": 96,
+          "pairs": 656,
+          "right": 136
+        }
+      },
+      "eligible_rows": 1804,
+      "minimum": 90,
+      "original": {
+        "diff": 136,
+        "dropped": 0,
+        "edits": 0,
+        "left": 77,
+        "pairs": 711,
+        "right": 213
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 90,
+        "left": 111,
+        "pairs": 644,
+        "right": 111
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 89,
+        "left": 111,
+        "pairs": 645,
+        "right": 112
+      },
+      "budgets": {
+        "1": {
+          "diff": 132,
+          "dropped": 0,
+          "edits": 1,
+          "left": 78,
+          "pairs": 709,
+          "right": 210
+        },
+        "10": {
+          "diff": 109,
+          "dropped": 0,
+          "edits": 10,
+          "left": 84,
+          "pairs": 701,
+          "right": 193
+        },
+        "100": {
+          "diff": -10,
+          "dropped": 0,
+          "edits": 100,
+          "left": 111,
+          "pairs": 634,
+          "right": 101
+        },
+        "150": {
+          "diff": -60,
+          "dropped": 0,
+          "edits": 150,
+          "left": 113,
+          "pairs": 584,
+          "right": 53
+        },
+        "200": {
+          "diff": -83,
+          "dropped": 0,
+          "edits": 200,
+          "left": 126,
+          "pairs": 610,
+          "right": 43
+        },
+        "25": {
+          "diff": 79,
+          "dropped": 0,
+          "edits": 25,
+          "left": 87,
+          "pairs": 682,
+          "right": 166
+        },
+        "5": {
+          "diff": 120,
+          "dropped": 0,
+          "edits": 5,
+          "left": 80,
+          "pairs": 703,
+          "right": 200
+        },
+        "50": {
+          "diff": 40,
+          "dropped": 0,
+          "edits": 50,
+          "left": 96,
+          "pairs": 656,
+          "right": 136
+        }
+      },
+      "eligible_rows": 1804,
+      "minimum": 90,
+      "original": {
+        "diff": 136,
+        "dropped": 0,
+        "edits": 0,
+        "left": 77,
+        "pairs": 711,
+        "right": 213
+      }
+    }
+  },
+  "tuned-archive": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 230,
+        "left": 213,
+        "pairs": 513,
+        "right": 213
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 229,
+        "left": 213,
+        "pairs": 514,
+        "right": 214
+      },
+      "budgets": {
+        "1": {
+          "diff": 344,
+          "dropped": 0,
+          "edits": 1,
+          "left": 152,
+          "pairs": 725,
+          "right": 496
+        },
+        "10": {
+          "diff": 317,
+          "dropped": 0,
+          "edits": 10,
+          "left": 163,
+          "pairs": 720,
+          "right": 480
+        },
+        "100": {
+          "diff": 130,
+          "dropped": 0,
+          "edits": 100,
+          "left": 191,
+          "pairs": 600,
+          "right": 321
+        },
+        "150": {
+          "diff": 80,
+          "dropped": 0,
+          "edits": 150,
+          "left": 213,
+          "pairs": 593,
+          "right": 293
+        },
+        "200": {
+          "diff": 30,
+          "dropped": 0,
+          "edits": 200,
+          "left": 213,
+          "pairs": 543,
+          "right": 243
+        },
+        "25": {
+          "diff": 277,
+          "dropped": 0,
+          "edits": 25,
+          "left": 172,
+          "pairs": 703,
+          "right": 449
+        },
+        "5": {
+          "diff": 332,
+          "dropped": 0,
+          "edits": 5,
+          "left": 158,
+          "pairs": 725,
+          "right": 490
+        },
+        "50": {
+          "diff": 227,
+          "dropped": 0,
+          "edits": 50,
+          "left": 187,
+          "pairs": 692,
+          "right": 414
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 230,
+      "original": {
+        "diff": 348,
+        "dropped": 0,
+        "edits": 0,
+        "left": 151,
+        "pairs": 726,
+        "right": 499
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 230,
+        "left": 213,
+        "pairs": 513,
+        "right": 213
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 229,
+        "left": 213,
+        "pairs": 514,
+        "right": 214
+      },
+      "budgets": {
+        "1": {
+          "diff": 344,
+          "dropped": 0,
+          "edits": 1,
+          "left": 152,
+          "pairs": 725,
+          "right": 496
+        },
+        "10": {
+          "diff": 317,
+          "dropped": 0,
+          "edits": 10,
+          "left": 163,
+          "pairs": 720,
+          "right": 480
+        },
+        "100": {
+          "diff": 130,
+          "dropped": 0,
+          "edits": 100,
+          "left": 191,
+          "pairs": 600,
+          "right": 321
+        },
+        "150": {
+          "diff": 80,
+          "dropped": 0,
+          "edits": 150,
+          "left": 213,
+          "pairs": 593,
+          "right": 293
+        },
+        "200": {
+          "diff": 30,
+          "dropped": 0,
+          "edits": 200,
+          "left": 213,
+          "pairs": 543,
+          "right": 243
+        },
+        "25": {
+          "diff": 277,
+          "dropped": 0,
+          "edits": 25,
+          "left": 172,
+          "pairs": 703,
+          "right": 449
+        },
+        "5": {
+          "diff": 332,
+          "dropped": 0,
+          "edits": 5,
+          "left": 158,
+          "pairs": 725,
+          "right": 490
+        },
+        "50": {
+          "diff": 227,
+          "dropped": 0,
+          "edits": 50,
+          "left": 187,
+          "pairs": 692,
+          "right": 414
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 230,
+      "original": {
+        "diff": 348,
+        "dropped": 0,
+        "edits": 0,
+        "left": 151,
+        "pairs": 726,
+        "right": 499
+      }
+    }
+  },
+  "tuned-full": {
+    "flip": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 234,
+        "left": 208,
+        "pairs": 500,
+        "right": 208
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 233,
+        "left": 208,
+        "pairs": 501,
+        "right": 209
+      },
+      "budgets": {
+        "1": {
+          "diff": 349,
+          "dropped": 0,
+          "edits": 1,
+          "left": 151,
+          "pairs": 725,
+          "right": 500
+        },
+        "10": {
+          "diff": 322,
+          "dropped": 0,
+          "edits": 10,
+          "left": 161,
+          "pairs": 718,
+          "right": 483
+        },
+        "100": {
+          "diff": 134,
+          "dropped": 0,
+          "edits": 100,
+          "left": 188,
+          "pairs": 594,
+          "right": 322
+        },
+        "150": {
+          "diff": 84,
+          "dropped": 0,
+          "edits": 150,
+          "left": 208,
+          "pairs": 584,
+          "right": 292
+        },
+        "200": {
+          "diff": 34,
+          "dropped": 0,
+          "edits": 200,
+          "left": 208,
+          "pairs": 534,
+          "right": 242
+        },
+        "25": {
+          "diff": 281,
+          "dropped": 0,
+          "edits": 25,
+          "left": 169,
+          "pairs": 698,
+          "right": 450
+        },
+        "5": {
+          "diff": 337,
+          "dropped": 0,
+          "edits": 5,
+          "left": 156,
+          "pairs": 723,
+          "right": 493
+        },
+        "50": {
+          "diff": 231,
+          "dropped": 0,
+          "edits": 50,
+          "left": 183,
+          "pairs": 686,
+          "right": 414
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 234,
+      "original": {
+        "diff": 353,
+        "dropped": 0,
+        "edits": 0,
+        "left": 150,
+        "pairs": 726,
+        "right": 503
+      }
+    },
+    "flip_or_exclude": {
+      "at_boundary": {
+        "diff": 0,
+        "dropped": 0,
+        "edits": 234,
+        "left": 208,
+        "pairs": 500,
+        "right": 208
+      },
+      "best_below": {
+        "diff": 1,
+        "dropped": 0,
+        "edits": 233,
+        "left": 208,
+        "pairs": 501,
+        "right": 209
+      },
+      "budgets": {
+        "1": {
+          "diff": 349,
+          "dropped": 0,
+          "edits": 1,
+          "left": 151,
+          "pairs": 725,
+          "right": 500
+        },
+        "10": {
+          "diff": 322,
+          "dropped": 0,
+          "edits": 10,
+          "left": 161,
+          "pairs": 718,
+          "right": 483
+        },
+        "100": {
+          "diff": 134,
+          "dropped": 0,
+          "edits": 100,
+          "left": 188,
+          "pairs": 594,
+          "right": 322
+        },
+        "150": {
+          "diff": 84,
+          "dropped": 0,
+          "edits": 150,
+          "left": 208,
+          "pairs": 584,
+          "right": 292
+        },
+        "200": {
+          "diff": 34,
+          "dropped": 0,
+          "edits": 200,
+          "left": 208,
+          "pairs": 534,
+          "right": 242
+        },
+        "25": {
+          "diff": 281,
+          "dropped": 0,
+          "edits": 25,
+          "left": 169,
+          "pairs": 698,
+          "right": 450
+        },
+        "5": {
+          "diff": 337,
+          "dropped": 0,
+          "edits": 5,
+          "left": 156,
+          "pairs": 723,
+          "right": 493
+        },
+        "50": {
+          "diff": 231,
+          "dropped": 0,
+          "edits": 50,
+          "left": 183,
+          "pairs": 686,
+          "right": 414
+        }
+      },
+      "eligible_rows": 1829,
+      "minimum": 234,
+      "original": {
+        "diff": 353,
+        "dropped": 0,
+        "edits": 0,
+        "left": 150,
+        "pairs": 726,
+        "right": 503
+      }
+    }
+  }
+}

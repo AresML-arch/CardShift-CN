@@ -1,0 +1,11 @@
+{
+  "archive/protocol.json": "34d693b5b846e511831ba63010b60839b18cd19620cdfd7a204fcc194806b29e",
+  "archive/records.json": "5c9b6191fb4dac3e4a71918dafd406e609ac9077fa89534c5e78e7c2b43821ef",
+  "data/inputs.jsonl": "673560a71d7c8edfd96fd0412be7ea90a0af4037b539b0e71367d6d15d3fd264",
+  "data/lists.jsonl": "27c40d893ae686e98ec0112515865f21379a8322793a4ccb88d9718d00ada164",
+  "data/manifest.json": "dbeeb8c57a9192eb6a0ae53b4f6d5fbceb7f62a7ee2a73993c9e316cc8182fd2",
+  "data/pairs.jsonl": "e3f4117a556d0757bb21f6c905bb3747382cfbf75ff73ca905d5bd23e72cf91c",
+  "data/references.jsonl": "a03980cabe8204915757c8ab340fdb1b0931b000f84352b9a8a6a5d0c83809d9",
+  "prompts/compact_zh.txt": "4aa5d756c50130970f488db7778dc0baf70983fd5789b11eabe898e602a7f106",
+  "prompts/rubric_zh.txt": "9eaf2e6c67e513cc55d00dce6a526a5f9cac703ef2ba95e8ce1977bdbe9474f4"
+}

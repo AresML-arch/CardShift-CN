@@ -1,0 +1,196 @@
+{
+  "main": {
+    "request": {
+      "records": 1829,
+      "correct": 1294,
+      "balanced": 0.7079604161683808,
+      "auc": 0.7700651757952642,
+      "joint": 358,
+      "pairs": 726,
+      "one_char": 5,
+      "strictly_ordered": 586
+    },
+    "listing": {
+      "records": 1829,
+      "correct": 933,
+      "balanced": 0.5111049988041139,
+      "auc": 0.5117555608706051,
+      "joint": 0,
+      "pairs": 726,
+      "one_char": 0,
+      "strictly_ordered": 0
+    },
+    "both": {
+      "records": 1829,
+      "correct": 1290,
+      "balanced": 0.7060117196842861,
+      "auc": 0.7620001195886152,
+      "joint": 345,
+      "pairs": 726,
+      "one_char": 4,
+      "strictly_ordered": 580
+    }
+  },
+  "additional_seeds": {
+    "20261215": {
+      "request": {
+        "records": 1829,
+        "correct": 1310,
+        "balanced": 0.7167597464721358,
+        "auc": 0.7777331977995695,
+        "joint": 373,
+        "pairs": 726,
+        "one_char": 5,
+        "strictly_ordered": 582
+      },
+      "listing": {
+        "records": 1829,
+        "correct": 947,
+        "balanced": 0.51883580483138,
+        "auc": 0.5185159052858168,
+        "joint": 0,
+        "pairs": 726,
+        "one_char": 0,
+        "strictly_ordered": 0
+      },
+      "both": {
+        "records": 1829,
+        "correct": 1308,
+        "balanced": 0.7159800287012676,
+        "auc": 0.7703151160009568,
+        "joint": 358,
+        "pairs": 726,
+        "one_char": 5,
+        "strictly_ordered": 587
+      }
+    },
+    "20261216": {
+      "request": {
+        "records": 1829,
+        "correct": 1308,
+        "balanced": 0.7157163358048313,
+        "auc": 0.7736689787132265,
+        "joint": 370,
+        "pairs": 726,
+        "one_char": 4,
+        "strictly_ordered": 579
+      },
+      "listing": {
+        "records": 1829,
+        "correct": 946,
+        "balanced": 0.5181822530495097,
+        "auc": 0.5146508012437216,
+        "joint": 0,
+        "pairs": 726,
+        "one_char": 0,
+        "strictly_ordered": 0
+      },
+      "both": {
+        "records": 1829,
+        "correct": 1291,
+        "balanced": 0.7065397034202343,
+        "auc": 0.7620365941162401,
+        "joint": 346,
+        "pairs": 726,
+        "one_char": 5,
+        "strictly_ordered": 584
+      }
+    },
+    "20261217": {
+      "request": {
+        "records": 1829,
+        "correct": 1300,
+        "balanced": 0.7114296818942836,
+        "auc": 0.776712508969146,
+        "joint": 360,
+        "pairs": 726,
+        "one_char": 4,
+        "strictly_ordered": 581
+      },
+      "listing": {
+        "records": 1829,
+        "correct": 934,
+        "balanced": 0.5116329825400622,
+        "auc": 0.5198277923941641,
+        "joint": 0,
+        "pairs": 726,
+        "one_char": 0,
+        "strictly_ordered": 0
+      },
+      "both": {
+        "records": 1829,
+        "correct": 1287,
+        "balanced": 0.7043900980626645,
+        "auc": 0.7686570198517101,
+        "joint": 340,
+        "pairs": 726,
+        "one_char": 5,
+        "strictly_ordered": 583
+      }
+    },
+    "20261218": {
+      "request": {
+        "records": 1829,
+        "correct": 1298,
+        "balanced": 0.7102104759626884,
+        "auc": 0.7744630471179144,
+        "joint": 355,
+        "pairs": 726,
+        "one_char": 4,
+        "strictly_ordered": 579
+      },
+      "listing": {
+        "records": 1829,
+        "correct": 950,
+        "balanced": 0.5203569720162641,
+        "auc": 0.5202021047596268,
+        "joint": 0,
+        "pairs": 726,
+        "one_char": 0,
+        "strictly_ordered": 0
+      },
+      "both": {
+        "records": 1829,
+        "correct": 1288,
+        "balanced": 0.704867854580244,
+        "auc": 0.7670031093039942,
+        "joint": 343,
+        "pairs": 726,
+        "one_char": 4,
+        "strictly_ordered": 580
+      }
+    },
+    "20261219": {
+      "request": {
+        "records": 1829,
+        "correct": 1302,
+        "balanced": 0.7124982061707725,
+        "auc": 0.7788381966036833,
+        "joint": 360,
+        "pairs": 726,
+        "one_char": 3,
+        "strictly_ordered": 592
+      },
+      "listing": {
+        "records": 1829,
+        "correct": 944,
+        "balanced": 0.517126285577613,
+        "auc": 0.5235984214302798,
+        "joint": 0,
+        "pairs": 726,
+        "one_char": 0,
+        "strictly_ordered": 0
+      },
+      "both": {
+        "records": 1829,
+        "correct": 1311,
+        "balanced": 0.7175137526907438,
+        "auc": 0.7713639081559436,
+        "joint": 359,
+        "pairs": 726,
+        "one_char": 4,
+        "strictly_ordered": 587
+      }
+    }
+  }
+}

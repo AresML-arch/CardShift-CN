@@ -1,5 +1,7 @@
 # CardShift-CN
 
+**Paper update v1.1.0** · [First replies, lexical controls and exact label sensitivity](audit_v11/README.md). Run `python audit_v11/check.py --data ../CardShift-CN-data` after the quick start. The dataset and example browser stay at v1.0.0.
+
 **Can a shopping assistant tell which of two requests the same product satisfies?** Change 黄 (yellow) to 白 (white) in a request about chicks. A tuned model names the correct color and still accepts both requests. Compare [CS0779 and CS0344](https://aresml-arch.github.io/CardShift-CN/#pairs/CS0779/CS0344) or inspect the [photograph](https://github.com/AresML-arch/CardShift-CN-data/blob/v1.0.0/images/c2/c29ec366509af68cdf5dd68a8c5f67791a31d7f312ec27aadf718dd6912761cb.jpg).
 
 [Browse examples](https://aresml-arch.github.io/CardShift-CN/) · [Dataset](https://github.com/AresML-arch/CardShift-CN-data/tree/v1.0.0) · [Data statement](DATA.md) · [Scoring guide](#score-your-model) · [Apache-2.0](LICENSE)
@@ -18,7 +20,7 @@ The tuned checkpoint is private. On the 749 historical same-card pairs, it solve
 Use Python 3.11 or 3.12. The historical check needs only NumPy and runs on CPU without downloading photographs.
 
 ```bash
-git clone --depth 1 --branch v1.0.0 https://github.com/AresML-arch/CardShift-CN.git
+git clone --depth 1 --branch v1.1.0 https://github.com/AresML-arch/CardShift-CN.git
 cd CardShift-CN
 python -m pip install -r requirements.txt
 python verify.py

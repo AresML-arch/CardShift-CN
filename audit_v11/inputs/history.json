@@ -1,0 +1,44 @@
+{
+  "empty_queries": 22,
+  "http200": 1746,
+  "models": [
+    "DeepSeek-V4.1-Flash-1017",
+    "Qwen3.5-397B-A17B-FP8"
+  ],
+  "nonempty_all_removed": 1254,
+  "positions": 7052,
+  "queries": 1746,
+  "review_counts": {
+    "agreed_flip": 288,
+    "agreed_flip_held": 2,
+    "agreed_flip_removed": 18,
+    "agreed_flip_retained": 268,
+    "agreed_same": 1088,
+    "decided_coverage": 0.9969104016477858,
+    "disagreement": 564,
+    "disagreement_held": 2,
+    "disagreement_removed": 2,
+    "disagreement_retained": 560,
+    "ds_matches_original": 1597,
+    "ds_valid": 1942,
+    "held": 6,
+    "missing": 2,
+    "paired_coverage": 0.9989701338825953,
+    "paired_valid": 1940,
+    "planned": 1942,
+    "qwen_matches_original": 1144,
+    "qwen_valid": 1940,
+    "removed": 20,
+    "retained": 1916,
+    "reviewed": 852
+  },
+  "slots": {
+    "image_unavailable": 9,
+    "not_found": 1,
+    "ok": 1520,
+    "raw_empty": 88,
+    "short_raw": 11,
+    "upstream_filter": 5423
+  },
+  "source_rows": 1763
+}
